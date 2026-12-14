@@ -105,6 +105,8 @@ def main():
         ap.error("A language is required: set it in config/movies.json or pass --language")
     movie, _ = split_movie_language(configured_movie)
     language_pages = cfg.get("language_pages", {})
+    if language_pages and language not in language_pages and not args.url:
+        ap.error(f"No BFilmy page URL configured for language '{language}' on movie '{movie}'")
     page_url = args.url or language_pages.get(language) or cfg.get("url")
     venues = [x.strip() for x in (args.venues.replace("\\n", "\n").splitlines() if args.venues else cfg.get("venues", [])) if x.strip()]
     start, end = args.from_date or cfg.get("from_date"), args.to_date or cfg.get("to_date")
