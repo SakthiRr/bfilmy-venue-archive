@@ -48,7 +48,7 @@ def split_movie_language(value, fallback=""):
     raw = str(value or "").strip()
     # BFilmy daily API titles can include format/language metadata,
     # e.g. "Parasakthi [2D | Tamil]".
-    bracketed = re.match(r"^(.*?)\\s*\\[([^\\]]+)\\]\\s*$", raw)
+    bracketed = re.match(r"^(.*?)\s*\[([^\]]+)\]\s*$", raw)
     if bracketed:
         metadata = bracketed.group(2).strip()
         for language in sorted(LANGUAGES, key=len, reverse=True):
