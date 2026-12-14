@@ -173,6 +173,7 @@ def main():
         print(f"[{index}/{len(days)}] {day}: {len(records)} API records, {len(matches)} target screenings" + (f" ({error})" if error else ""))
         time.sleep(0.15)
     report = []
+    api_error_dates = {item["date"] for item in errors}
     for venue in venues:
         for day in days:
             rows = [r for r in all_matches if r["requested_venue"] == venue and r["date"] == day]
@@ -187,7 +188,7 @@ def main():
                 status = "DATA_FOUND"
             else:
                 admits = gross = seats = occupancy = None
-                status = "NO_DATA"
+                status = "API_ERROR" if day in api_error_dates else "NO_DATA"
             report.append({"movie":movie,"language":language,"venue":venue,"date":day,"gross":gross if gross is not None else "",
                            "admits":int(admits) if admits is not None else "","shows":len(rows) if rows else "",
                            "occupancy":occupancy if occupancy is not None else "","total_seats":int(seats) if seats is not None else "",
@@ -200,13 +201,15 @@ def main():
     (out/"daily_api_log.json").write_text(json.dumps(daily_summary,indent=2),encoding="utf-8")
     (out/"errors.json").write_text(json.dumps(errors,indent=2),encoding="utf-8")
     found=sum(r["status"]=="DATA_FOUND" for r in report)
+    no_data=sum(r["status"]=="NO_DATA" for r in report)
+    api_error_rows=sum(r["status"]=="API_ERROR" for r in report)
     summary={"movie":movie,"language":language,"page_url":page_url,"api_root":API_ROOT,"venues":venues,"release_date":release_date,"from_date":start,"to_date":end,
              "days_requested":len(days),"days_api_errors":len(errors),"api_records_matched":len(all_matches),"diagnostic_title_rows_all_languages":sum(d["title_rows_all_languages"] for d in source_diagnostics),
-             "report_rows":len(report),"data_found":found,"no_data":len(report)-found,
+             "report_rows":len(report),"data_found":found,"no_data":no_data,"api_error_rows":api_error_rows,
              "aggregation":{"shows":"number of matching screening records","admits":"sum of sold tickets",
                             "gross":"sum of screening gross","occupancy":"sum sold / sum totalSeats * 100",
                             "note":"The source occupancy text was not used because captured records showed 0% despite non-zero sold seats."},
-             "warning":"NO_DATA means no matching screening record was returned for this movie and language; under the project's reporting rule, that means no shows recorded for that venue/date in BFilmy."}
+             "status_rules":{"DATA_FOUND":"BFilmy returned matching screenings for the selected movie and language.","NO_DATA":"Successful BFilmy response contained no matching screenings; no shows recorded for that venue/date.","API_ERROR":"The daily API request failed; this is not a no-show result."}}
     (out/"run_summary.json").write_text(json.dumps(summary,indent=2),encoding="utf-8")
     print(json.dumps(summary,indent=2)); print("REPORT_DIR="+str(out))
     return 0
