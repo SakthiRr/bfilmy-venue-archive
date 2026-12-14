@@ -40,12 +40,14 @@ def fetch_day(day):
         if attempt < 2:
             time.sleep(2 * (attempt + 1))
     return url, [], error
+def movie_title_matches(value, requested):
+    # Diagnostic title match across languages; does not imply a Tamil sales match.
+    title = norm(requested.replace("Tamil", ""))
+    return bool(title) and norm(value).startswith(title)
 def movie_matches(value, requested):
     raw = str(value or "")
-    # Require the requested movie title and Tamil language; exclude Hindi/Telugu/Kannada versions.
-    title = norm(requested.replace("Tamil", ""))
-    actual = norm(raw)
-    return actual.startswith(title) and "tamil" in raw.lower()
+    # Report metrics only for the requested movie's Tamil version.
+    return movie_title_matches(raw, requested) and "tamil" in raw.lower()
 def venue_matches(row, requested):
     venue = norm(row.get("venue", ""))
     city = norm(row.get("city", ""))
@@ -110,14 +112,26 @@ def main():
     if len(venues) > 15: ap.error("Maximum 15 venues per run")
     out = Path(args.output_dir) / norm(movie) / datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     out.mkdir(parents=True, exist_ok=True)
-    daily_summary, all_matches, errors = [], [], []
+    daily_summary, all_matches, errors, source_diagnostics = [], [], [], []
     for index, day in enumerate(days, 1):
         api_url, records, error = fetch_day(day)
         if error:
             errors.append({"date":day,"url":api_url,"error":error})
         matches = []
+        diagnostic_labels = {}
+        diagnostic_title_rows = 0
         for row in records:
-            if not isinstance(row, dict) or not movie_matches(row.get("movie"), movie):
+            if not isinstance(row, dict) or not movie_title_matches(row.get("movie"), movie):
+                continue
+            diagnostic_title_rows += 1
+            label = (
+                str(row.get("movie") or ""),
+                str(row.get("venue") or ""),
+                str(row.get("city") or ""),
+                str(row.get("chain") or "")
+            )
+            diagnostic_labels[label] = diagnostic_labels.get(label, 0) + 1
+            if not movie_matches(row.get("movie"), movie):
                 continue
             for requested in venues:
                 if venue_matches(row, requested):
@@ -130,7 +144,18 @@ def main():
                     })
                     break
         all_matches.extend(matches)
-        daily_summary.append({"date":day,"api_url":api_url,"api_records":len(records),"matched_screenings":len(matches),"error":error})
+        source_diagnostics.append({
+            "date": day,
+            "api_url": api_url,
+            "api_error": error,
+            "requested_movie": movie,
+            "title_rows_all_languages": diagnostic_title_rows,
+            "source_labels": [
+                {"movie": key[0], "venue": key[1], "city": key[2], "chain": key[3], "records": count}
+                for key, count in sorted(diagnostic_labels.items())
+            ]
+        })
+        daily_summary.append({"date":day,"api_url":api_url,"api_records":len(records),"matched_screenings":len(matches),"diagnostic_title_rows_all_languages":diagnostic_title_rows,"error":error})
         print(f"[{index}/{len(days)}] {day}: {len(records)} API records, {len(matches)} target screenings" + (f" ({error})" if error else ""))
         time.sleep(0.15)
     report = []
@@ -157,11 +182,12 @@ def main():
     with (out/"venue_daily_report.csv").open("w",newline="",encoding="utf-8-sig") as f:
         writer=csv.DictWriter(f,fieldnames=fields); writer.writeheader(); writer.writerows(report)
     (out/"matched_screenings.json").write_text(json.dumps(all_matches,ensure_ascii=False,indent=2),encoding="utf-8")
+    (out/"source_venue_diagnostics.json").write_text(json.dumps(source_diagnostics,ensure_ascii=False,indent=2),encoding="utf-8")
     (out/"daily_api_log.json").write_text(json.dumps(daily_summary,indent=2),encoding="utf-8")
     (out/"errors.json").write_text(json.dumps(errors,indent=2),encoding="utf-8")
     found=sum(r["status"]=="DATA_FOUND" for r in report)
     summary={"movie":movie,"page_url":page_url,"api_root":API_ROOT,"venues":venues,"release_date":release_date,"from_date":start,"to_date":end,
-             "days_requested":len(days),"days_api_errors":len(errors),"api_records_matched":len(all_matches),
+             "days_requested":len(days),"days_api_errors":len(errors),"api_records_matched":len(all_matches),"diagnostic_title_rows_all_languages":sum(d["title_rows_all_languages"] for d in source_diagnostics),
              "report_rows":len(report),"data_found":found,"no_data":len(report)-found,
              "aggregation":{"shows":"number of matching screening records","admits":"sum of sold tickets",
                             "gross":"sum of screening gross","occupancy":"sum sold / sum totalSeats * 100",
