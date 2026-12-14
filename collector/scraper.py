@@ -41,12 +41,15 @@ def fetch_day(day):
             time.sleep(2 * (attempt + 1))
     return url, [], error
 LANGUAGES = ("Tamil", "Hindi", "Telugu", "Kannada", "Malayalam", "Punjabi", "Bengali", "Bhojpuri", "Marathi", "Gujarati", "English")
+def canonical_language(value):
+    raw = str(value or "").strip()
+    return next((item for item in LANGUAGES if item.lower() == raw.lower()), raw)
 def split_movie_language(value, fallback=""):
     raw = str(value or "").strip()
     for language in sorted(LANGUAGES, key=len, reverse=True):
         if raw.lower().endswith(language.lower()):
             return raw[:-len(language)].strip(" -_:"), language
-    return raw, fallback
+    return raw, canonical_language(fallback)
 def movie_title_matches(value, requested):
     # Match the base title regardless of language for diagnostics only.
     title, _ = split_movie_language(requested)
@@ -100,7 +103,7 @@ def main():
         cfg = matches[0]
     configured_movie = args.movie or cfg.get("movie")
     _, inferred_language = split_movie_language(configured_movie)
-    language = args.language or cfg.get("language") or inferred_language
+    language = canonical_language(args.language or cfg.get("language") or inferred_language)
     if not language:
         ap.error("A language is required: set it in config/movies.json or pass --language")
     movie, _ = split_movie_language(configured_movie)
