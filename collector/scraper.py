@@ -74,15 +74,36 @@ def as_number(value):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", default="config/test_config.json")
+    ap.add_argument("--movie-id", help="Select a movie from config/movies.json")
     ap.add_argument("--movie"); ap.add_argument("--url"); ap.add_argument("--venues")
     ap.add_argument("--from-date"); ap.add_argument("--to-date"); ap.add_argument("--output-dir", default="output")
     args = ap.parse_args()
     cfg = json.loads(Path(args.config).read_text()) if Path(args.config).exists() else {}
+    if args.movie_id:
+        registry_path = Path("config/movies.json")
+        if not registry_path.exists():
+            ap.error("config/movies.json was not found")
+        registry = json.loads(registry_path.read_text(encoding="utf-8"))
+        matches = [item for item in registry.get("movies", []) if item.get("id") == args.movie_id]
+        if len(matches) != 1:
+            ap.error(f"Movie ID '{args.movie_id}' was not found exactly once in config/movies.json")
+        cfg = matches[0]
     movie = args.movie or cfg.get("movie")
     page_url = args.url or cfg.get("url")
     venues = [x.strip() for x in (args.venues.replace("\\n", "\n").splitlines() if args.venues else cfg.get("venues", [])) if x.strip()]
     start, end = args.from_date or cfg.get("from_date"), args.to_date or cfg.get("to_date")
+    release_date = cfg.get("release_date")
     if not all([movie, page_url, venues, start, end]): ap.error("movie, url, venues, from-date and to-date are required")
+    try:
+        date.fromisoformat(start); date.fromisoformat(end)
+        if release_date:
+            date.fromisoformat(release_date)
+            if date.fromisoformat(start) < date.fromisoformat(release_date):
+                ap.error("from-date cannot be earlier than the movie release_date")
+        if date.fromisoformat(end) < date.fromisoformat(start):
+            ap.error("to-date cannot be earlier than from-date")
+    except ValueError as exc:
+        ap.error(f"Invalid movie date configuration: {exc}")
     parsed = urlparse(page_url)
     if parsed.scheme != "https" or parsed.hostname != "bfilmy.pages.dev": ap.error("URL must be an HTTPS bfilmy.pages.dev page")
     days = list(calendar_days(start, end))
@@ -139,7 +160,7 @@ def main():
     (out/"daily_api_log.json").write_text(json.dumps(daily_summary,indent=2),encoding="utf-8")
     (out/"errors.json").write_text(json.dumps(errors,indent=2),encoding="utf-8")
     found=sum(r["status"]=="DATA_FOUND" for r in report)
-    summary={"movie":movie,"page_url":page_url,"api_root":API_ROOT,"venues":venues,"from_date":start,"to_date":end,
+    summary={"movie":movie,"page_url":page_url,"api_root":API_ROOT,"venues":venues,"release_date":release_date,"from_date":start,"to_date":end,
              "days_requested":len(days),"days_api_errors":len(errors),"api_records_matched":len(all_matches),
              "report_rows":len(report),"data_found":found,"no_data":len(report)-found,
              "aggregation":{"shows":"number of matching screening records","admits":"sum of sold tickets",
