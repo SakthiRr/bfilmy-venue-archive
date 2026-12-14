@@ -1,0 +1,27 @@
+{
+  "movie": "Jailer 2 Tamil",
+  "page_url": "https://bfilmy.pages.dev/box-office/jailer-2-tamil-15-october-2026",
+  "api_root": "https://bfilmyapi2026.pages.dev/daily/data",
+  "venues": [
+    "Sri SaKthi cinemas Tirupur",
+    "Sri SaKthi cinemas Pollachi",
+    "Sri SaKthi cinemas Erode",
+    "Umaa Rajendra cinemas Dindigul"
+  ],
+  "from_date": "2026-10-15",
+  "to_date": "2026-11-30",
+  "days_requested": 47,
+  "days_api_errors": 0,
+  "api_records_matched": 1667,
+  "report_rows": 188,
+  "data_found": 162,
+  "no_data": 26,
+  "aggregation": {
+    "shows": "number of matching screening records",
+    "admits": "sum of sold tickets",
+    "gross": "sum of screening gross",
+    "occupancy": "sum sold / sum totalSeats * 100",
+    "note": "The source occupancy text was not used because captured records showed 0% despite non-zero sold seats."
+  },
+  "warning": "NO_DATA means no matching screening record was returned; it does not prove the venue had no shows."
+}
