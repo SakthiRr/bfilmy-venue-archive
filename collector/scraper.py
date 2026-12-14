@@ -40,14 +40,21 @@ def fetch_day(day):
         if attempt < 2:
             time.sleep(2 * (attempt + 1))
     return url, [], error
+LANGUAGES = ("Tamil", "Hindi", "Telugu", "Kannada", "Malayalam", "Punjabi", "Bengali", "Bhojpuri", "Marathi", "Gujarati", "English")
+def split_movie_language(value, fallback=""):
+    raw = str(value or "").strip()
+    for language in sorted(LANGUAGES, key=len, reverse=True):
+        if raw.lower().endswith(language.lower()):
+            return raw[:-len(language)].strip(" -_:"), language
+    return raw, fallback
 def movie_title_matches(value, requested):
-    # Diagnostic title match across languages; does not imply a Tamil sales match.
-    title = norm(requested.replace("Tamil", ""))
-    return bool(title) and norm(value).startswith(title)
-def movie_matches(value, requested):
-    raw = str(value or "")
-    # Report metrics only for the requested movie's Tamil version.
-    return movie_title_matches(raw, requested) and "tamil" in raw.lower()
+    # Match the base title regardless of language for diagnostics only.
+    title, _ = split_movie_language(requested)
+    return bool(norm(title)) and norm(value).startswith(norm(title))
+def movie_matches(value, requested, language):
+    source_title, source_language = split_movie_language(value)
+    requested_title, _ = split_movie_language(requested)
+    return norm(source_title).startswith(norm(requested_title)) and source_language.lower() == language.lower()
 def venue_matches(row, requested):
     venue = norm(row.get("venue", ""))
     city = norm(row.get("city", ""))
@@ -77,6 +84,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", default="config/test_config.json")
     ap.add_argument("--movie-id", help="Select a movie from config/movies.json")
+    ap.add_argument("--language", help="Language to collect (overrides the movie's configured default)")
     ap.add_argument("--movie"); ap.add_argument("--url"); ap.add_argument("--venues")
     ap.add_argument("--from-date"); ap.add_argument("--to-date"); ap.add_argument("--output-dir", default="output")
     args = ap.parse_args()
@@ -90,12 +98,18 @@ def main():
         if len(matches) != 1:
             ap.error(f"Movie ID '{args.movie_id}' was not found exactly once in config/movies.json")
         cfg = matches[0]
-    movie = args.movie or cfg.get("movie")
-    page_url = args.url or cfg.get("url")
+    configured_movie = args.movie or cfg.get("movie")
+    _, inferred_language = split_movie_language(configured_movie)
+    language = args.language or cfg.get("language") or inferred_language
+    if not language:
+        ap.error("A language is required: set it in config/movies.json or pass --language")
+    movie, _ = split_movie_language(configured_movie)
+    language_pages = cfg.get("language_pages", {})
+    page_url = args.url or language_pages.get(language) or cfg.get("url")
     venues = [x.strip() for x in (args.venues.replace("\\n", "\n").splitlines() if args.venues else cfg.get("venues", [])) if x.strip()]
     start, end = args.from_date or cfg.get("from_date"), args.to_date or cfg.get("to_date")
     release_date = cfg.get("release_date")
-    if not all([movie, page_url, venues, start, end]): ap.error("movie, url, venues, from-date and to-date are required")
+    if not all([movie, page_url, venues, start, end]): ap.error("movie, language-specific BFilmy URL, venues, from-date and to-date are required")
     try:
         date.fromisoformat(start); date.fromisoformat(end)
         if release_date:
@@ -110,7 +124,7 @@ def main():
     if parsed.scheme != "https" or parsed.hostname != "bfilmy.pages.dev": ap.error("URL must be an HTTPS bfilmy.pages.dev page")
     days = list(calendar_days(start, end))
     if len(venues) > 15: ap.error("Maximum 15 venues per run")
-    out = Path(args.output_dir) / norm(movie) / datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    out = Path(args.output_dir) / norm(movie) / norm(language) / datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     out.mkdir(parents=True, exist_ok=True)
     daily_summary, all_matches, errors, source_diagnostics = [], [], [], []
     for index, day in enumerate(days, 1):
@@ -131,13 +145,13 @@ def main():
                 str(row.get("chain") or "")
             )
             diagnostic_labels[label] = diagnostic_labels.get(label, 0) + 1
-            if not movie_matches(row.get("movie"), movie):
+            if not movie_matches(row.get("movie"), movie, language):
                 continue
             for requested in venues:
                 if venue_matches(row, requested):
                     matches.append({
                         "date":day, "requested_venue":requested, "source_venue":row.get("venue"),
-                        "city":row.get("city"), "movie":row.get("movie"), "session_id":row.get("session_id"),
+                        "city":row.get("city"), "movie":row.get("movie"), "language":language, "session_id":row.get("session_id"),
                         "time":row.get("time"), "sold":as_number(row.get("sold")),
                         "gross":as_number(row.get("gross")), "total_seats":as_number(row.get("totalSeats")),
                         "source_occupancy":row.get("occupancy"), "api_url":api_url
@@ -174,7 +188,7 @@ def main():
             else:
                 admits = gross = seats = occupancy = None
                 status = "NO_DATA"
-            report.append({"movie":movie,"venue":venue,"date":day,"gross":gross if gross is not None else "",
+            report.append({"movie":movie,"language":language,"venue":venue,"date":day,"gross":gross if gross is not None else "",
                            "admits":int(admits) if admits is not None else "","shows":len(rows) if rows else "",
                            "occupancy":occupancy if occupancy is not None else "","total_seats":int(seats) if seats is not None else "",
                            "status":status})
@@ -186,13 +200,13 @@ def main():
     (out/"daily_api_log.json").write_text(json.dumps(daily_summary,indent=2),encoding="utf-8")
     (out/"errors.json").write_text(json.dumps(errors,indent=2),encoding="utf-8")
     found=sum(r["status"]=="DATA_FOUND" for r in report)
-    summary={"movie":movie,"page_url":page_url,"api_root":API_ROOT,"venues":venues,"release_date":release_date,"from_date":start,"to_date":end,
+    summary={"movie":movie,"language":language,"page_url":page_url,"api_root":API_ROOT,"venues":venues,"release_date":release_date,"from_date":start,"to_date":end,
              "days_requested":len(days),"days_api_errors":len(errors),"api_records_matched":len(all_matches),"diagnostic_title_rows_all_languages":sum(d["title_rows_all_languages"] for d in source_diagnostics),
              "report_rows":len(report),"data_found":found,"no_data":len(report)-found,
              "aggregation":{"shows":"number of matching screening records","admits":"sum of sold tickets",
                             "gross":"sum of screening gross","occupancy":"sum sold / sum totalSeats * 100",
                             "note":"The source occupancy text was not used because captured records showed 0% despite non-zero sold seats."},
-             "warning":"NO_DATA means no matching screening record was returned; it does not prove the venue had no shows."}
+             "warning":"NO_DATA means no matching screening record was returned for this movie and language; under the project's reporting rule, that means no shows recorded for that venue/date in BFilmy."}
     (out/"run_summary.json").write_text(json.dumps(summary,indent=2),encoding="utf-8")
     print(json.dumps(summary,indent=2)); print("REPORT_DIR="+str(out))
     return 0
