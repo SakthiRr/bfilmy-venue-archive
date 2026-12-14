@@ -1,6 +1,6 @@
 # Jana Nayagan Tamil — BFilmy NO_DATA audit
 
-Audit source: the completed manual run at `output/jananayagantamil/20261214T225802Z/`.
+Audit source: the completed manual run at `output/jananayagantamil/20261214T230352Z/`, including its `source_venue_diagnostics.json`.
 Only the saved BFilmy API response-derived files from that run were used. No third-party cinema or ticketing source was consulted.
 
 ## Run integrity
@@ -10,7 +10,7 @@ Only the saved BFilmy API response-derived files from that run were used. No thi
 - Matching screening records: 1,639.
 - DATA_FOUND venue/date rows: 261.
 - NO_DATA venue/date rows: 531.
-- NO_DATA remains blank; it is not converted to zero.
+- `NO_DATA` remains a literal status in the CSV. Under the project's agreed reporting rule, it means no shows were recorded for that venue on that date in BFilmy's successful daily response.
 
 ## BFilmy source venue labels actually matched
 
@@ -42,6 +42,11 @@ Only the saved BFilmy API response-derived files from that run were used. No thi
 4. Do not change the six configured venue names or widen matching rules based only on these gaps. A future diagnostic should inspect the raw BFilmy `data` rows for selected gap dates and compare the movie/venue/city fields before adding any alias.
 5. The current collector records API record counts and matches, but not all raw rows. Retaining a compact per-day list of raw BFilmy movie/venue/city labels would make future NO_DATA diagnosis conclusive without storing unrelated full payloads.
 
-## Recommended next technical step
+## Reporting interpretation
 
-Add a BFilmy-only diagnostic output to the collector: for each day, record distinct source `movie`, `venue`, and `city` labels for rows whose movie title contains the requested title (including non-matching languages). This will show whether the title exists that day under a different venue label, without changing the report's matching rules or filling any gaps. Keep manual-only execution and the 15-venue limit.
+- `DATA_FOUND`: BFilmy returned one or more matching screenings for the configured venue/date.
+- `NO_DATA`: BFilmy's successful daily response contained no matching screenings for the configured venue/date. In this archive, this means **no shows that day according to BFilmy**.
+- API/network failure: collection failed; it must not be labelled `NO_DATA` and cannot be interpreted as a no-show day.
+- Keep `NO_DATA` as a text status in the CSV; do not replace it with a numeric zero.
+
+The collector remains manual-only, BFilmy-only, and limited to 15 venues per run.
