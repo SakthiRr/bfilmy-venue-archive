@@ -8,6 +8,11 @@ on:
         required: true
         default: jailer2tamil
         type: string
+      language:
+        description: Language to collect (leave blank to use the movie's configured default)
+        required: false
+        default: ""
+        type: string
 
 permissions:
   contents: write
@@ -32,9 +37,14 @@ jobs:
           pip install -r requirements.txt
       - name: Run venue extractor
         run: |
-          python collector/scraper.py --movie-id "$MOVIE_ID"
+          if [ -n "$LANGUAGE" ]; then
+            python collector/scraper.py --movie-id "$MOVIE_ID" --language "$LANGUAGE"
+          else
+            python collector/scraper.py --movie-id "$MOVIE_ID"
+          fi
         env:
           MOVIE_ID: ${{ inputs.movie_id }}
+          LANGUAGE: ${{ inputs.language }}
       - name: Upload report and diagnostics
         if: always()
         uses: actions/upload-artifact@v4
