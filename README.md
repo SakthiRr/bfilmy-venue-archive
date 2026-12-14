@@ -14,7 +14,7 @@ The initial movie entry is stored in `config/movies.json`. Each movie has its ow
 The collector requests one daily JSON file per calendar date from:
 `https://bfilmyapi2026.pages.dev/daily/data/YYYY/MM-DD_finaldetailed.json`
 
-It filters screening records to the requested movie's Tamil version and maps the four test venues using their names and city fields. The venue mapping accounts for BFilmy naming variants such as `Sri Sakthi Cinemas Multiplex: Tirupur`.
+It filters screening records by both the base movie title and the selected language. Each run records one language only; language variants are never combined. The GitHub Actions form accepts an optional language override. If left blank, the movie's configured language is used. Language-specific BFilmy page URLs are selected from the movie registry. The venue mapping accounts for BFilmy naming variants such as `Sri Sakthi Cinemas Multiplex: Tirupur`.
 
 ## Calculations
 
@@ -43,16 +43,16 @@ Collection is **manual only**. No scheduled or automatic runs are configured. St
 1. Open the **Actions** tab.
 2. Select **BFilmy Venue Extractor**.
 3. Tap **Run workflow**.
-4. Enter the movie ID from `config/movies.json` (the initial ID is `jailer2tamil`). The collector reads that movie's own URL, venues, release date, and date range.
+4. Enter the movie ID from `config/movies.json`. Optionally enter a language (for example, Tamil or Hindi); leave it blank to use the configured default. The collector selects the matching language-specific BFilmy page URL, then applies the language filter.
 5. Review the report artifact and the committed files under `output/`.
 
 ## Output files
 
-Each run creates `output/<movie-slug>/<run-id>/` containing:
-- `venue_daily_report.csv` — one row per requested venue per date.
+Each run creates `output/<movie-slug>/<language>/<run-id>/` containing:
+- `venue_daily_report.csv` — one row per requested venue per date, including the selected language.
 - `matched_screenings.json` — every matched screening with source venue, session, seats, sold and gross.
 - `daily_api_log.json` — API request status and record counts for each date.
-- `source_venue_diagnostics.json` — all-language rows for the selected movie title, grouped by the exact BFilmy movie, venue, city and chain labels returned each day. This is diagnostic only; it does not change Tamil report matching or fill missing values.
+- `source_venue_diagnostics.json` — all-language rows for the selected base movie title, grouped by exact BFilmy movie, venue, city and chain labels. Only the selected language is included in the sales report.
 - `errors.json` — failed or unavailable daily API requests.
 - `run_summary.json` — totals, aggregation rules and warnings.
 
