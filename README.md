@@ -4,7 +4,7 @@ A GitHub Actions-powered collector for **movie-specific, venue-wise daily screen
 
 ## First test: Jailer 2 Tamil
 
-Defaults are stored in `config/test_config.json`:
+The initial movie entry is stored in `config/movies.json`. Each movie has its own `id`, title, release date, collection start/end dates, BFilmy page URL, and venue list.
 - Movie page: https://bfilmy.pages.dev/box-office/jailer-2-tamil-15-october-2026
 - Venues: Sri SaKthi cinemas Tirupur; Sri SaKthi cinemas Pollachi; Sri SaKthi cinemas Erode; Umaa Rajendra cinemas Dindigul
 - Date range: 2026-10-15 through 2026-11-30
@@ -36,14 +36,14 @@ BFilmy is the sole source of truth. Do not fill gaps, validate missing dates, or
 
 ## Collection mode
 
-Collection is **manual only**. No scheduled or automatic runs are configured. Start a run whenever you want from GitHub Actions using **Run workflow**. Each successful run stores a separate dated report folder and commits it to the repository. BFilmy remains the only data source; `NO_DATA` is never treated as confirmed zero.
+Collection is **manual only**. No scheduled or automatic runs are configured. Start a run whenever you want from GitHub Actions using **Run workflow** and enter the movie ID from `config/movies.json`. Each successful run stores a separate dated report folder and commits it to the repository. No cron or scheduled trigger is configured. BFilmy remains the only data source; `NO_DATA` is never treated as confirmed zero.
 
 ## Run on GitHub (Android-friendly)
 
 1. Open the **Actions** tab.
 2. Select **BFilmy Venue Extractor**.
 3. Tap **Run workflow**.
-4. Enter the movie, its BFilmy page URL, venue names (one per line), and date range. Defaults run the Jailer 2 test.
+4. Enter the movie ID from `config/movies.json` (the initial ID is `jailer2tamil`). The collector reads that movie's own URL, venues, release date, and date range.
 5. Review the report artifact and the committed files under `output/`.
 
 ## Output files
@@ -59,7 +59,7 @@ Each run creates `output/<movie-slug>/<run-id>/` containing:
 
 ```
 collector/scraper.py
-config/test_config.json
+config/movies.json
 .github/workflows/venue_extractor.yml
 requirements.txt
 output/
