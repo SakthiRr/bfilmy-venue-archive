@@ -52,6 +52,7 @@ Each run creates `output/<movie-slug>/<run-id>/` containing:
 - `venue_daily_report.csv` — one row per requested venue per date.
 - `matched_screenings.json` — every matched screening with source venue, session, seats, sold and gross.
 - `daily_api_log.json` — API request status and record counts for each date.
+- `source_venue_diagnostics.json` — all-language rows for the selected movie title, grouped by the exact BFilmy movie, venue, city and chain labels returned each day. This is diagnostic only; it does not change Tamil report matching or fill missing values.
 - `errors.json` — failed or unavailable daily API requests.
 - `run_summary.json` — totals, aggregation rules and warnings.
 
