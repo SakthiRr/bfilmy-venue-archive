@@ -146,7 +146,7 @@ def main():
             r=by.get((venue,d))
             if r:
                 vals=[r.get(k) for k in ("shows","admits","gross","occupancy")]
-                status="CONFIRMED_ZERO" if any(v==0 for v in vals if v is not None) else "DATA_FOUND"
+                status="CONFIRMED_ZERO" if r.get("shows")==0 else "DATA_FOUND"
                 report.append(dict(movie=movie,venue=venue,date=d,gross=r.get("gross"),admits=r.get("admits"),shows=r.get("shows"),occupancy=r.get("occupancy"),status=status,match=r.get("match")))
             else:
                 report.append(dict(movie=movie,venue=venue,date=d,gross="",admits="",shows="",occupancy="",status="NO_DATA",match=""))
