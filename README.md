@@ -26,17 +26,17 @@ It filters screening records to the requested movie's Tamil version and maps the
 
 ## Source policy
 
-BFilmy is the sole source of truth. Do not fill gaps, validate missing dates, or replace values using BookMyShow or any other external source. If BFilmy returns no matching record, retain `NO_DATA`; do not infer zero shows, zero admits, or zero gross.
+BFilmy is the sole source of truth. Do not fill gaps, validate missing dates, or replace values using BookMyShow or any other external source. Under this project's reporting rule, if a successful BFilmy daily response contains no matching screening record for a configured venue, that venue had **no shows recorded for that date**. Keep the status as `NO_DATA`; do not turn it into a numeric zero or fabricate admits or gross.
 
 ## Data integrity
 
 - `DATA_FOUND`: one or more matching screening records were returned.
-- `NO_DATA`: no matching screening records were returned. This does **not** prove zero shows.
-- A date with a failed or missing API response is recorded in `errors.json` and `daily_api_log.json`; it is not converted to zero.
+- `NO_DATA`: the daily BFilmy response was successfully collected, but contained no matching screening records for that venue. For this archive, this means **no shows that day according to BFilmy**. The CSV retains the literal `NO_DATA` status rather than writing a numeric zero.
+- `API_ERROR` / failed request: the daily response could not be collected or was unavailable. This is a collection failure, not a no-show result; it is recorded in `errors.json` and `daily_api_log.json`.
 
 ## Collection mode
 
-Collection is **manual only**. No scheduled or automatic runs are configured. Start a run whenever you want from GitHub Actions using **Run workflow** and enter the movie ID from `config/movies.json`. Each successful run stores a separate dated report folder and commits it to the repository. No cron or scheduled trigger is configured. BFilmy remains the only data source; `NO_DATA` is never treated as confirmed zero.
+Collection is **manual only**. No scheduled or automatic runs are configured. Start a run whenever you want from GitHub Actions using **Run workflow** and enter the movie ID from `config/movies.json`. Each successful run stores a separate dated report folder and commits it to the repository. No cron or scheduled trigger is configured. BFilmy remains the only data source.
 
 ## Run on GitHub (Android-friendly)
 
