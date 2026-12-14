@@ -14,7 +14,7 @@ The initial movie entry is stored in `config/movies.json`. Each movie has its ow
 The collector requests one daily JSON file per calendar date from:
 `https://bfilmyapi2026.pages.dev/daily/data/YYYY/MM-DD_finaldetailed.json`
 
-It filters screening records by both the base movie title and the selected language. Each run records one language only; language variants are never combined. The GitHub Actions form accepts an optional language override. If left blank, the movie's configured language is used. Language-specific BFilmy page URLs are selected from the movie registry. The venue mapping accounts for BFilmy naming variants such as `Sri Sakthi Cinemas Multiplex: Tirupur`.
+It filters screening records by both the base movie title and the selected language. Each run records one language only; language variants are never combined. The GitHub Actions form accepts an optional language override. If left blank, the movie's configured language is used. Language-specific BFilmy page URLs are selected from the movie registry. If a language has no configured page URL for that movie, the collector stops with a clear error rather than silently using another language's page. Language names are case-insensitive. The venue mapping accounts for BFilmy naming variants such as `Sri Sakthi Cinemas Multiplex: Tirupur`.
 
 ## Calculations
 
@@ -32,7 +32,7 @@ BFilmy is the sole source of truth. Do not fill gaps, validate missing dates, or
 
 - `DATA_FOUND`: one or more matching screening records were returned.
 - `NO_DATA`: the daily BFilmy response was successfully collected, but contained no matching screening records for that venue. For this archive, this means **no shows that day according to BFilmy**. The CSV retains the literal `NO_DATA` status rather than writing a numeric zero.
-- `API_ERROR` / failed request: the daily response could not be collected or was unavailable. This is a collection failure, not a no-show result; it is recorded in `errors.json` and `daily_api_log.json`.
+- `API_ERROR`: the daily response could not be collected or was unavailable. This is a collection failure, not a no-show result; the venue/date row is labelled `API_ERROR` and the failure is recorded in `errors.json` and `daily_api_log.json`.
 
 ## Collection mode
 
