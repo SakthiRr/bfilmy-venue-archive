@@ -52,14 +52,14 @@ def venue_matches(row, requested):
     target = norm(requested)
     # Explicit BFilmy naming variants observed in the captured daily API.
     rules = [
-        (("srisakthi", "tirupur"), ("srisakthi", "tirupur")),
-        (("srisakthi", "pollachi"), ("srisakthi", "pollachi")),
-        (("srisakthi", "erode"), ("srisakthi", "erode")),
-        (("umaarajendra", "dindigul"), ("umaarajendra", "dindigul")),
+        (("srisakthi", "tirupur"), "srisakthi", "tirupur"),
+        (("srisakthi", "pollachi"), "srisakthi", "pollachi"),
+        (("srisakthi", "erode"), "srisakthi", "erode"),
+        (("umaarajendra", "dindigul"), "umaarajendra", "dindigul"),
     ]
-    for target_tokens, source_tokens in rules:
+    for target_tokens, source_brand, source_city in rules:
         if all(t in target for t in target_tokens):
-            return all(t in venue for t in source_tokens) and source_tokens[-1] in city
+            return source_brand in venue and source_city in city
     # Conservative fallback: all distinctive target tokens must occur in venue/city.
     tokens = [t for t in re.findall(r"[a-z0-9]+", requested.lower())
               if t not in {"cinema","cinemas","multiplex","theatre","theater"}]
