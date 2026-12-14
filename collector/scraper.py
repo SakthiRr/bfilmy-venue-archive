@@ -46,6 +46,14 @@ def canonical_language(value):
     return next((item for item in LANGUAGES if item.lower() == raw.lower()), raw)
 def split_movie_language(value, fallback=""):
     raw = str(value or "").strip()
+    # BFilmy daily API titles can include format/language metadata,
+    # e.g. "Parasakthi [2D | Tamil]".
+    bracketed = re.match(r"^(.*?)\\s*\\[([^\\]]+)\\]\\s*$", raw)
+    if bracketed:
+        metadata = bracketed.group(2).strip()
+        for language in sorted(LANGUAGES, key=len, reverse=True):
+            if re.search(rf"(?:^|[|,/;\\s]){re.escape(language)}\\s*$", metadata, re.IGNORECASE):
+                return bracketed.group(1).strip(), language
     for language in sorted(LANGUAGES, key=len, reverse=True):
         if raw.lower().endswith(language.lower()):
             return raw[:-len(language)].strip(" -_:"), language
