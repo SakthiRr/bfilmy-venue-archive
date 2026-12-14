@@ -24,6 +24,10 @@ It filters screening records to the requested movie's Tamil version and maps the
 - **Occupancy:** total sold tickets divided by total seats, multiplied by 100.
 - Source occupancy text is retained in the audit data but not used for the calculation: the captured sample returned `0%` even where sold seats were non-zero.
 
+## Source policy
+
+BFilmy is the sole source of truth. Do not fill gaps, validate missing dates, or replace values using BookMyShow or any other external source. If BFilmy returns no matching record, retain `NO_DATA`; do not infer zero shows, zero admits, or zero gross.
+
 ## Data integrity
 
 - `DATA_FOUND`: one or more matching screening records were returned.
