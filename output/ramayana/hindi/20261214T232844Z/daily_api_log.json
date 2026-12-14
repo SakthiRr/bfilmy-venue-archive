@@ -1,0 +1,330 @@
+[
+  {
+    "date": "2026-11-05",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/11-05_finaldetailed.json",
+    "api_records": 31356,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 24433,
+    "error": null
+  },
+  {
+    "date": "2026-11-06",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/11-06_finaldetailed.json",
+    "api_records": 35135,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 22354,
+    "error": null
+  },
+  {
+    "date": "2026-11-07",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/11-07_finaldetailed.json",
+    "api_records": 34608,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 22763,
+    "error": null
+  },
+  {
+    "date": "2026-11-08",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/11-08_finaldetailed.json",
+    "api_records": 32384,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 20824,
+    "error": null
+  },
+  {
+    "date": "2026-11-09",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/11-09_finaldetailed.json",
+    "api_records": 34182,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 23098,
+    "error": null
+  },
+  {
+    "date": "2026-11-10",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/11-10_finaldetailed.json",
+    "api_records": 33493,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 23083,
+    "error": null
+  },
+  {
+    "date": "2026-11-11",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/11-11_finaldetailed.json",
+    "api_records": 33137,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 22978,
+    "error": null
+  },
+  {
+    "date": "2026-11-12",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/11-12_finaldetailed.json",
+    "api_records": 32897,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 22704,
+    "error": null
+  },
+  {
+    "date": "2026-11-13",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/11-13_finaldetailed.json",
+    "api_records": 33196,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 22006,
+    "error": null
+  },
+  {
+    "date": "2026-11-14",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/11-14_finaldetailed.json",
+    "api_records": 33474,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 22199,
+    "error": null
+  },
+  {
+    "date": "2026-11-15",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/11-15_finaldetailed.json",
+    "api_records": 33175,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 22023,
+    "error": null
+  },
+  {
+    "date": "2026-11-16",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/11-16_finaldetailed.json",
+    "api_records": 32083,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 21268,
+    "error": null
+  },
+  {
+    "date": "2026-11-17",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/11-17_finaldetailed.json",
+    "api_records": 31905,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 21193,
+    "error": null
+  },
+  {
+    "date": "2026-11-18",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/11-18_finaldetailed.json",
+    "api_records": 31637,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 20927,
+    "error": null
+  },
+  {
+    "date": "2026-11-19",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/11-19_finaldetailed.json",
+    "api_records": 31630,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 20045,
+    "error": null
+  },
+  {
+    "date": "2026-11-20",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/11-20_finaldetailed.json",
+    "api_records": 34736,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 14913,
+    "error": null
+  },
+  {
+    "date": "2026-11-21",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/11-21_finaldetailed.json",
+    "api_records": 34455,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 15090,
+    "error": null
+  },
+  {
+    "date": "2026-11-22",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/11-22_finaldetailed.json",
+    "api_records": 34355,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 15389,
+    "error": null
+  },
+  {
+    "date": "2026-11-23",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/11-23_finaldetailed.json",
+    "api_records": 32749,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 14919,
+    "error": null
+  },
+  {
+    "date": "2026-11-24",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/11-24_finaldetailed.json",
+    "api_records": 32701,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 15051,
+    "error": null
+  },
+  {
+    "date": "2026-11-25",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/11-25_finaldetailed.json",
+    "api_records": 32379,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 14840,
+    "error": null
+  },
+  {
+    "date": "2026-11-26",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/11-26_finaldetailed.json",
+    "api_records": 32052,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 14550,
+    "error": null
+  },
+  {
+    "date": "2026-11-27",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/11-27_finaldetailed.json",
+    "api_records": 36454,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 6336,
+    "error": null
+  },
+  {
+    "date": "2026-11-28",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/11-28_finaldetailed.json",
+    "api_records": 36759,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 6862,
+    "error": null
+  },
+  {
+    "date": "2026-11-29",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/11-29_finaldetailed.json",
+    "api_records": 36595,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 7225,
+    "error": null
+  },
+  {
+    "date": "2026-11-30",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/11-30_finaldetailed.json",
+    "api_records": 34609,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 7446,
+    "error": null
+  },
+  {
+    "date": "2026-12-01",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/12-01_finaldetailed.json",
+    "api_records": 34241,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 7449,
+    "error": null
+  },
+  {
+    "date": "2026-12-02",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/12-02_finaldetailed.json",
+    "api_records": 33908,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 7444,
+    "error": null
+  },
+  {
+    "date": "2026-12-03",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/12-03_finaldetailed.json",
+    "api_records": 33820,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 7317,
+    "error": null
+  },
+  {
+    "date": "2026-12-04",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/12-04_finaldetailed.json",
+    "api_records": 36746,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 3199,
+    "error": null
+  },
+  {
+    "date": "2026-12-05",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/12-05_finaldetailed.json",
+    "api_records": 36900,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 3356,
+    "error": null
+  },
+  {
+    "date": "2026-12-06",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/12-06_finaldetailed.json",
+    "api_records": 36720,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 3501,
+    "error": null
+  },
+  {
+    "date": "2026-12-07",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/12-07_finaldetailed.json",
+    "api_records": 34719,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 3504,
+    "error": null
+  },
+  {
+    "date": "2026-12-08",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/12-08_finaldetailed.json",
+    "api_records": 34430,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 3506,
+    "error": null
+  },
+  {
+    "date": "2026-12-09",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/12-09_finaldetailed.json",
+    "api_records": 33915,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 3480,
+    "error": null
+  },
+  {
+    "date": "2026-12-10",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/12-10_finaldetailed.json",
+    "api_records": 34790,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 3597,
+    "error": null
+  },
+  {
+    "date": "2026-12-11",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/12-11_finaldetailed.json",
+    "api_records": 35310,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 2998,
+    "error": null
+  },
+  {
+    "date": "2026-12-12",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/12-12_finaldetailed.json",
+    "api_records": 35662,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 3182,
+    "error": null
+  },
+  {
+    "date": "2026-12-13",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/12-13_finaldetailed.json",
+    "api_records": 35475,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 3253,
+    "error": null
+  },
+  {
+    "date": "2026-12-14",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/12-14_finaldetailed.json",
+    "api_records": 0,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 0,
+    "error": "HTTP_404"
+  },
+  {
+    "date": "2026-12-15",
+    "api_url": "https://bfilmyapi2026.pages.dev/daily/data/2026/12-15_finaldetailed.json",
+    "api_records": 0,
+    "matched_screenings": 0,
+    "diagnostic_title_rows_all_languages": 0,
+    "error": "HTTP_404"
+  }
+]
