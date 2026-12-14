@@ -34,13 +34,12 @@ Only the saved BFilmy API response-derived files from that run were used. No thi
 | Kavundampalayam | 2026-08-14–2026-12-01 |
 | Gobichettipalayam | 2026-09-04–2026-12-01 |
 
-## Findings and limits
+## Findings
 
-1. The current conservative venue matcher already matches the observed BFilmy naming variants for all six configured venues, including the Kalpana Kavundampalayam label and both Dharapuram labels. The 531 gaps are therefore not explained by a simple punctuation or brand-name mismatch in this saved run.
-2. The gaps are contiguous for long periods and the daily fetch log reports zero API errors. This is consistent with the API returning no matching movie/venue rows for those dates, but the saved run does not preserve the complete raw API payloads. It cannot prove whether BFilmy omitted those records upstream or whether an unobserved naming variant exists on a missing date.
-3. No missing values have been filled, estimated, or interpreted as zero.
-4. Do not change the six configured venue names or widen matching rules based only on these gaps. A future diagnostic should inspect the raw BFilmy `data` rows for selected gap dates and compare the movie/venue/city fields before adding any alias.
-5. The current collector records API record counts and matches, but not all raw rows. Retaining a compact per-day list of raw BFilmy movie/venue/city labels would make future NO_DATA diagnosis conclusive without storing unrelated full payloads.
+1. The venue matcher matches the observed BFilmy naming variants for all six configured venues, including the Kalpana Kavundampalayam label and both Dharapuram labels.
+2. The later diagnostic run recorded all-language rows for the selected movie title and inspected venue/city labels. It found no alternative BFilmy venue labels in the configured cinema locations that explain the long `NO_DATA` periods. On 2026-08-08, Dharapuram had a Vasantha Theatre record, but no Sri Sakthi record.
+3. The diagnostic run had zero daily API errors. Under the project's agreed reporting rule, the 531 `NO_DATA` venue/date rows mean no shows were recorded for those venues on those dates according to BFilmy.
+4. No missing values have been filled, estimated, or replaced with data from another source. The six configured venues remain unchanged.
 
 ## Reporting interpretation
 
