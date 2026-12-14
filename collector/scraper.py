@@ -98,7 +98,7 @@ def main():
     a=ap.parse_args()
     cfg=json.loads(Path(a.config).read_text()) if Path(a.config).exists() else {}
     movie=a.movie or cfg.get("movie"); url=a.url or cfg.get("url")
-    venues=[x.strip() for x in (a.venues.split("|") if a.venues else cfg.get("venues",[])) if x.strip()]
+    venues=[x.strip() for x in (a.venues.replace("\\n","\n").split("|") if a.venues else cfg.get("venues",[])) if x.strip()]
     start=a.from_date or cfg.get("from_date"); end=a.to_date or cfg.get("to_date")
     if not all([movie,url,venues,start,end]): ap.error("movie, url, venues, from-date and to-date are required")
     parsed=urlparse(url)
