@@ -12,7 +12,11 @@
         "Sri SaKthi cinemas Pollachi",
         "Sri SaKthi cinemas Erode",
         "Umaa Rajendra cinemas Dindigul"
-      ]
+      ],
+      "language": "Tamil",
+      "language_pages": {
+        "Tamil": "https://bfilmy.pages.dev/box-office/jailer-2-tamil-15-october-2026"
+      }
     },
     {
       "id": "jananayagantamil",
@@ -28,7 +32,11 @@
         "Sri Sakthi Cinemas Dharapuram",
         "Sri Sakthi Cinemas Kavundampalayam",
         "Zeon Cinemas Gobichettipalayam"
-      ]
+      ],
+      "language": "Tamil",
+      "language_pages": {
+        "Tamil": "https://bfilmy.pages.dev/box-office/jana-nayagan-tamil-23-july-2026"
+      }
     }
   ]
 }
