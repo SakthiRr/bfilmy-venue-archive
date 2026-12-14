@@ -1,0 +1,37 @@
+{
+  "movie": "Parasakthi",
+  "language": "Tamil",
+  "page_url": "https://bfilmy.pages.dev/box-office/parasakthi-tamil-10-january-2026",
+  "api_root": "https://bfilmyapi2026.pages.dev/daily/data",
+  "venues": [
+    "Sri Sakthi Cinemas Multiplex Tirupur",
+    "Sri Sakthi Cinemas Erode",
+    "Sri Sakthi Cinemas Pollachi",
+    "Sri Sakthi Cinemas Dharapuram",
+    "Sri Sakthi Cinemas Kavundampalayam",
+    "Zeon Cinemas Gobichettipalayam"
+  ],
+  "release_date": "2026-01-10",
+  "from_date": "2026-01-10",
+  "to_date": "2026-03-15",
+  "days_requested": 65,
+  "days_api_errors": 0,
+  "api_records_matched": 794,
+  "diagnostic_title_rows_all_languages": 26960,
+  "report_rows": 390,
+  "data_found": 120,
+  "no_data": 270,
+  "api_error_rows": 0,
+  "aggregation": {
+    "shows": "number of matching screening records",
+    "admits": "sum of sold tickets",
+    "gross": "sum of screening gross",
+    "occupancy": "sum sold / sum totalSeats * 100",
+    "note": "The source occupancy text was not used because captured records showed 0% despite non-zero sold seats."
+  },
+  "status_rules": {
+    "DATA_FOUND": "BFilmy returned matching screenings for the selected movie and language.",
+    "NO_DATA": "Successful BFilmy response contained no matching screenings; no shows recorded for that venue/date.",
+    "API_ERROR": "The daily API request failed; this is not a no-show result."
+  }
+}
