@@ -30,11 +30,9 @@ It filters screening records to the requested movie's Tamil version and maps the
 - `NO_DATA`: no matching screening records were returned. This does **not** prove zero shows.
 - A date with a failed or missing API response is recorded in `errors.json` and `daily_api_log.json`; it is not converted to zero.
 
-## Automated daily collection
+## Collection mode
 
-GitHub Actions is scheduled to run daily at 02:30 UTC. Scheduled runs collect the previous UTC calendar day for the movie and venues in `config/test_config.json` (currently the Jailer 2 Tamil four-venue test). Manual runs still support any movie, BFilmy page, venues, and date range through **Run workflow**. Each successful run stores a separate dated report folder and commits it to the repository.
-
-This is the first automation stage, not yet the complete all-movie archive: new movies and venue sets still need to be added/configured deliberately. BFilmy remains the only data source. `NO_DATA` is never treated as confirmed zero.
+Collection is **manual only**. No scheduled or automatic runs are configured. Start a run whenever you want from GitHub Actions using **Run workflow**. Each successful run stores a separate dated report folder and commits it to the repository. BFilmy remains the only data source; `NO_DATA` is never treated as confirmed zero.
 
 ## Run on GitHub (Android-friendly)
 
