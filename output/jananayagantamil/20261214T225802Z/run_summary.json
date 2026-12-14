@@ -1,0 +1,30 @@
+{
+  "movie": "Jana Nayagan Tamil",
+  "page_url": "https://bfilmy.pages.dev/box-office/jana-nayagan-tamil-23-july-2026",
+  "api_root": "https://bfilmyapi2026.pages.dev/daily/data",
+  "venues": [
+    "Sri Sakthi Cinemas Multiplex Tirupur",
+    "Sri Sakthi Cinemas Erode",
+    "Sri Sakthi Cinemas Pollachi",
+    "Sri Sakthi Cinemas Dharapuram",
+    "Sri Sakthi Cinemas Kavundampalayam",
+    "Zeon Cinemas Gobichettipalayam"
+  ],
+  "release_date": "2026-07-23",
+  "from_date": "2026-07-23",
+  "to_date": "2026-12-01",
+  "days_requested": 132,
+  "days_api_errors": 0,
+  "api_records_matched": 1639,
+  "report_rows": 792,
+  "data_found": 261,
+  "no_data": 531,
+  "aggregation": {
+    "shows": "number of matching screening records",
+    "admits": "sum of sold tickets",
+    "gross": "sum of screening gross",
+    "occupancy": "sum sold / sum totalSeats * 100",
+    "note": "The source occupancy text was not used because captured records showed 0% despite non-zero sold seats."
+  },
+  "warning": "NO_DATA means no matching screening record was returned; it does not prove the venue had no shows."
+}
