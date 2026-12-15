@@ -101,6 +101,16 @@ def main():
     ap.add_argument("--from-date"); ap.add_argument("--to-date"); ap.add_argument("--output-dir", default="output")
     args = ap.parse_args()
     cfg = json.loads(Path(args.config).read_text()) if Path(args.config).exists() else {}
+    if not args.movie_id:
+        missing = [
+            name for name, value in (
+                ("movie name", args.movie), ("language", args.language),
+                ("BFilmy page URL", args.url), ("from date", args.from_date),
+                ("to date", args.to_date), ("venues", args.venues)
+            ) if not value
+        ]
+        if missing:
+            ap.error("For a new movie, provide: " + ", ".join(missing))
     if args.movie_id:
         registry_path = Path("config/movies.json")
         if not registry_path.exists():
