@@ -3,13 +3,26 @@ name: BFilmy Venue Extractor
 on:
   workflow_dispatch:
     inputs:
+      mode:
+        description: Choose normal collection or inspect a BFilmy date page
+        required: true
+        default: collect
+        type: choice
+        options:
+          - collect
+          - probe
       movie_id:
-        description: Movie ID from config/movies.json
+        description: Movie ID from config/movies.json (used in collect mode)
         required: true
         default: jailer2tamil
         type: string
       language:
         description: Language to collect (leave blank to use the movie's configured default)
+        required: false
+        default: ""
+        type: string
+      probe_url:
+        description: Exact BFilmy date-specific page URL (required in probe mode)
         required: false
         default: ""
         type: string
@@ -32,10 +45,22 @@ jobs:
           python-version: "3.12"
           cache: pip
       - name: Install dependencies
+        if: inputs.mode == 'collect'
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
+      - name: Inspect BFilmy date page
+        if: inputs.mode == 'probe'
+        run: |
+          if [ -z "$PROBE_URL" ]; then
+            echo "probe_url is required when mode=probe"
+            exit 1
+          fi
+          python collector/page_probe.py --url "$PROBE_URL" --output-dir output/page_probe
+        env:
+          PROBE_URL: ${{ inputs.probe_url }}
       - name: Run venue extractor
+        if: inputs.mode == 'collect'
         run: |
           if [ -n "$LANGUAGE" ]; then
             python collector/scraper.py --movie-id "$MOVIE_ID" --language "$LANGUAGE"
@@ -54,7 +79,7 @@ jobs:
           if-no-files-found: warn
           retention-days: 30
       - name: Commit report to repository
-        if: success()
+        if: success() && inputs.mode == 'collect'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
