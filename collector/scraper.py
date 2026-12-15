@@ -136,7 +136,7 @@ def main():
     configured_movie = args.movie or cfg.get("movie")
     if not configured_movie and args.url:
         slug = urlparse(args.url).path.rstrip("/").split("/")[-1]
-        slug = re.sub(r"-\\d{1,2}-[a-z]+-\\d{4}$", "", slug, flags=re.IGNORECASE)
+        slug = re.sub(r"-\d{1,2}-[a-z]+-\d{4}$", "", slug, flags=re.IGNORECASE)
         language_suffix = re.escape((args.language or "").strip())
         if language_suffix:
             slug = re.sub(rf"-{language_suffix}$", "", slug, flags=re.IGNORECASE)
