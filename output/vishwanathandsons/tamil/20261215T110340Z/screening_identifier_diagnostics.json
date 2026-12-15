@@ -1,0 +1,28 @@
+{
+  "matched_records": 1002,
+  "session_id_present_records": 906,
+  "missing_session_id_records": 96,
+  "reused_session_id_groups": [
+    {
+      "date": "2026-08-17",
+      "requested_venue": "Sri Sakthi Cinemas Multiplex Tirupur",
+      "session_id": "188022",
+      "records": 2,
+      "times": [
+        "01:30 PM",
+        "01:40 PM"
+      ]
+    }
+  ],
+  "exact_duplicate_source_groups": [
+    {
+      "fingerprint": "0db85761a69eef3e567de5fbd4ac807033718d7328108056135e54effd9e2f47",
+      "records": 2,
+      "date": "2026-08-21",
+      "requested_venue": "Sri Sakthi Cinemas Dharapuram",
+      "time": "10:00 PM",
+      "audi": "SCREEN 1"
+    }
+  ],
+  "note": "Diagnostics only. No source records are removed, merged, or excluded from totals."
+}
