@@ -12,7 +12,7 @@ on:
           - collect
           - probe
       movie_id:
-        description: Existing movie ID from config/movies.json; leave blank for a new movie
+        description: Existing movie ID, or optional new archive ID; unknown IDs work when all new-movie details are supplied
         required: false
         default: ""
         type: string
