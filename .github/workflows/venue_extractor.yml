@@ -12,12 +12,37 @@ on:
           - collect
           - probe
       movie_id:
-        description: Movie ID from config/movies.json (used in collect mode)
-        required: true
-        default: jailer2tamil
+        description: Existing movie ID from config/movies.json; leave blank for a new movie
+        required: false
+        default: ""
+        type: string
+      movie_name:
+        description: New movie name, or optional title override for an existing movie
+        required: false
+        default: ""
         type: string
       language:
-        description: Language to collect (leave blank to use the movie's configured default)
+        description: Language to collect (required for a new movie; blank uses the configured default)
+        required: false
+        default: ""
+        type: string
+      page_url:
+        description: BFilmy movie page URL (required for a new movie; optional override)
+        required: false
+        default: ""
+        type: string
+      from_date:
+        description: Collection start date YYYY-MM-DD (optional override)
+        required: false
+        default: ""
+        type: string
+      to_date:
+        description: Collection end date YYYY-MM-DD (optional override)
+        required: false
+        default: ""
+        type: string
+      venues:
+        description: Venue names, one per line (required for a new movie; max 15)
         required: false
         default: ""
         type: string
@@ -69,14 +94,23 @@ jobs:
       - name: Run venue extractor
         if: inputs.mode == 'collect'
         run: |
-          if [ -n "$LANGUAGE" ]; then
-            python collector/scraper.py --movie-id "$MOVIE_ID" --language "$LANGUAGE"
-          else
-            python collector/scraper.py --movie-id "$MOVIE_ID"
-          fi
+          args=()
+          if [ -n "$MOVIE_ID" ]; then args+=(--movie-id "$MOVIE_ID"); fi
+          if [ -n "$MOVIE_NAME" ]; then args+=(--movie "$MOVIE_NAME"); fi
+          if [ -n "$LANGUAGE" ]; then args+=(--language "$LANGUAGE"); fi
+          if [ -n "$PAGE_URL" ]; then args+=(--url "$PAGE_URL"); fi
+          if [ -n "$FROM_DATE" ]; then args+=(--from-date "$FROM_DATE"); fi
+          if [ -n "$TO_DATE" ]; then args+=(--to-date "$TO_DATE"); fi
+          if [ -n "$VENUES" ]; then args+=(--venues "$VENUES"); fi
+          python collector/scraper.py "${args[@]}"
         env:
           MOVIE_ID: ${{ inputs.movie_id }}
+          MOVIE_NAME: ${{ inputs.movie_name }}
           LANGUAGE: ${{ inputs.language }}
+          PAGE_URL: ${{ inputs.page_url }}
+          FROM_DATE: ${{ inputs.from_date }}
+          TO_DATE: ${{ inputs.to_date }}
+          VENUES: ${{ inputs.venues }}
       - name: Upload report and diagnostics
         if: always()
         uses: actions/upload-artifact@v4
