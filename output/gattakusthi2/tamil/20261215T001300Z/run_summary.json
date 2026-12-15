@@ -1,0 +1,37 @@
+{
+  "movie": "Gatta Kusthi 2",
+  "language": "Tamil",
+  "page_url": "https://bfilmy.pages.dev/box-office/gatta-kusthi-2-tamil-3-july-2026",
+  "api_root": "https://bfilmyapi2026.pages.dev/daily/data",
+  "venues": [
+    "Sri Sakthi Cinemas Multiplex Tirupur",
+    "Sri Sakthi Cinemas Erode",
+    "Sri Sakthi Cinemas Pollachi",
+    "Sri Sakthi Cinemas Dharapuram",
+    "Sri Sakthi Cinemas Kavundampalayam",
+    "Zeon Cinemas Gobichettipalayam"
+  ],
+  "release_date": "2026-07-03",
+  "from_date": "2026-07-03",
+  "to_date": "2026-09-30",
+  "days_requested": 90,
+  "days_api_errors": 0,
+  "api_records_matched": 1121,
+  "diagnostic_title_rows_all_languages": 34422,
+  "report_rows": 540,
+  "data_found": 175,
+  "no_data": 365,
+  "api_error_rows": 0,
+  "aggregation": {
+    "shows": "number of matching screening records",
+    "admits": "sum of sold tickets",
+    "gross": "sum of screening gross",
+    "occupancy": "sum sold / sum totalSeats * 100",
+    "note": "The source occupancy text was not used because captured records showed 0% despite non-zero sold seats."
+  },
+  "status_rules": {
+    "DATA_FOUND": "BFilmy returned matching screenings for the selected movie and language.",
+    "NO_DATA": "Successful BFilmy response contained no matching screenings; no shows recorded for that venue/date.",
+    "API_ERROR": "The daily API request failed; this is not a no-show result."
+  }
+}
