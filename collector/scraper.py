@@ -100,27 +100,47 @@ def main():
     ap.add_argument("--movie"); ap.add_argument("--url"); ap.add_argument("--venues")
     ap.add_argument("--from-date"); ap.add_argument("--to-date"); ap.add_argument("--output-dir", default="output")
     args = ap.parse_args()
+    # GitHub Actions text inputs can contain accidental leading/trailing spaces.
+    for field in ("movie_id", "movie", "language", "url", "from_date", "to_date", "venues"):
+        value = getattr(args, field)
+        if isinstance(value, str):
+            setattr(args, field, value.strip())
     cfg = json.loads(Path(args.config).read_text()) if Path(args.config).exists() else {}
+    registry = {"movies": []}
+    registry_path = Path("config/movies.json")
+    if args.movie_id:
+        if not registry_path.exists():
+            ap.error("config/movies.json was not found")
+        registry = json.loads(registry_path.read_text(encoding="utf-8"))
+        matches = [item for item in registry.get("movies", []) if str(item.get("id", "")).strip() == args.movie_id]
+        if len(matches) == 1:
+            cfg = matches[0]
+        elif not all([args.language, args.url, args.from_date, args.to_date, args.venues]):
+            ap.error(
+                f"Movie ID '{args.movie_id}' is not registered. For a new movie, provide "
+                "language, BFilmy page URL, from date, end date and venues; movie name may be inferred from the URL."
+            )
+        else:
+            # An unregistered ID plus complete manual inputs is a new movie run.
+            cfg = {}
     if not args.movie_id:
         missing = [
             name for name, value in (
-                ("movie name", args.movie), ("language", args.language),
-                ("BFilmy page URL", args.url), ("from date", args.from_date),
-                ("to date", args.to_date), ("venues", args.venues)
+                ("language", args.language), ("BFilmy page URL", args.url),
+                ("from date", args.from_date), ("to date", args.to_date),
+                ("venues", args.venues)
             ) if not value
         ]
         if missing:
             ap.error("For a new movie, provide: " + ", ".join(missing))
-    if args.movie_id:
-        registry_path = Path("config/movies.json")
-        if not registry_path.exists():
-            ap.error("config/movies.json was not found")
-        registry = json.loads(registry_path.read_text(encoding="utf-8"))
-        matches = [item for item in registry.get("movies", []) if item.get("id") == args.movie_id]
-        if len(matches) != 1:
-            ap.error(f"Movie ID '{args.movie_id}' was not found exactly once in config/movies.json")
-        cfg = matches[0]
     configured_movie = args.movie or cfg.get("movie")
+    if not configured_movie and args.url:
+        slug = urlparse(args.url).path.rstrip("/").split("/")[-1]
+        slug = re.sub(r"-\\d{1,2}-[a-z]+-\\d{4}$", "", slug, flags=re.IGNORECASE)
+        language_suffix = re.escape((args.language or "").strip())
+        if language_suffix:
+            slug = re.sub(rf"-{language_suffix}$", "", slug, flags=re.IGNORECASE)
+        configured_movie = slug.replace("-", " ").strip()
     _, inferred_language = split_movie_language(configured_movie)
     language = canonical_language(args.language or cfg.get("language") or inferred_language)
     if not language:
