@@ -1,0 +1,54 @@
+{
+  "matched_records": 1639,
+  "session_id_present_records": 1193,
+  "missing_session_id_records": 446,
+  "reused_session_id_groups": [
+    {
+      "date": "2026-07-29",
+      "requested_venue": "Sri Sakthi Cinemas Kavundampalayam",
+      "session_id": "18162",
+      "records": 2,
+      "times": [
+        "10:15 PM",
+        "11:00 PM"
+      ]
+    },
+    {
+      "date": "2026-08-20",
+      "requested_venue": "Sri Sakthi Cinemas Erode",
+      "session_id": "38721",
+      "records": 2,
+      "times": [
+        "02:25 PM",
+        "02:30 PM"
+      ]
+    }
+  ],
+  "exact_duplicate_source_groups": [
+    {
+      "fingerprint": "cad4db765f34aa3f33ff2c247358c3b0073870cdcb4a94b35b392911d100888e",
+      "records": 2,
+      "date": "2026-07-23",
+      "requested_venue": "Sri Sakthi Cinemas Pollachi",
+      "time": "12:30 PM",
+      "audi": "MEGAPIX"
+    },
+    {
+      "fingerprint": "feecb26d099ced7b754804b0ea157bedbaba7517f63920dc8af89a38e037d3ac",
+      "records": 2,
+      "date": "2026-07-25",
+      "requested_venue": "Sri Sakthi Cinemas Pollachi",
+      "time": "07:15 PM",
+      "audi": "SCREEN 4"
+    },
+    {
+      "fingerprint": "ef1d5c13b6b0e0218dd62af07c0c768165feaed261d61db2a8fd0af5ee4f0fa3",
+      "records": 2,
+      "date": "2026-07-25",
+      "requested_venue": "Sri Sakthi Cinemas Pollachi",
+      "time": "07:30 PM",
+      "audi": "MEGAPIX"
+    }
+  ],
+  "note": "Diagnostics only. No source records are removed, merged, or excluded from totals."
+}
