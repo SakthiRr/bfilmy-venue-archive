@@ -79,6 +79,26 @@
       "language_pages": {
         "Tamil": "https://bfilmy.pages.dev/box-office/parasakthi-tamil-10-january-2026"
       }
+    },
+    {
+      "id": "gattakusthi2tamil",
+      "movie": "Gatta Kusthi 2 Tamil",
+      "release_date": "2026-07-03",
+      "from_date": "2026-07-03",
+      "to_date": "2026-09-30",
+      "url": "https://bfilmy.pages.dev/box-office/gatta-kusthi-2-tamil-3-july-2026",
+      "venues": [
+        "Sri Sakthi Cinemas Multiplex Tirupur",
+        "Sri Sakthi Cinemas Erode",
+        "Sri Sakthi Cinemas Pollachi",
+        "Sri Sakthi Cinemas Dharapuram",
+        "Sri Sakthi Cinemas Kavundampalayam",
+        "Zeon Cinemas Gobichettipalayam"
+      ],
+      "language": "Tamil",
+      "language_pages": {
+        "Tamil": "https://bfilmy.pages.dev/box-office/gatta-kusthi-2-tamil-3-july-2026"
+      }
     }
   ]
 }
