@@ -62,7 +62,7 @@ async def main() -> None:
             }
             events.append(item)
             ctype = item["content_type"].lower()
-            if "json" in ctype or re.search(r"\\.json(?:$|[?])", response.url, re.I):
+            if "json" in ctype or re.search(r"\.json(?:$|[?])", response.url, re.I):
                 try:
                     body = await response.body()
                     if len(body) <= 15 * 1024 * 1024:
