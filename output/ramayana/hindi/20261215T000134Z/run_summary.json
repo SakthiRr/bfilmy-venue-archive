@@ -1,0 +1,37 @@
+{
+  "movie": "Ramayana",
+  "language": "Hindi",
+  "page_url": "https://bfilmy.pages.dev/box-office/ramayana-hindi-5-november-2026",
+  "api_root": "https://bfilmyapi2026.pages.dev/daily/data",
+  "venues": [
+    "Sri Sakthi Cinemas Multiplex Tirupur",
+    "Sri Sakthi Cinemas Erode",
+    "Sri Sakthi Cinemas Pollachi",
+    "Sri Sakthi Cinemas Dharapuram",
+    "Sri Sakthi Cinemas Kavundampalayam",
+    "Zeon Cinemas Gobichettipalayam"
+  ],
+  "release_date": "2026-11-05",
+  "from_date": "2026-11-05",
+  "to_date": "2026-12-14",
+  "days_requested": 40,
+  "days_api_errors": 1,
+  "api_records_matched": 75,
+  "diagnostic_title_rows_all_languages": 520305,
+  "report_rows": 240,
+  "data_found": 30,
+  "no_data": 204,
+  "api_error_rows": 6,
+  "aggregation": {
+    "shows": "number of matching screening records",
+    "admits": "sum of sold tickets",
+    "gross": "sum of screening gross",
+    "occupancy": "sum sold / sum totalSeats * 100",
+    "note": "The source occupancy text was not used because captured records showed 0% despite non-zero sold seats."
+  },
+  "status_rules": {
+    "DATA_FOUND": "BFilmy returned matching screenings for the selected movie and language.",
+    "NO_DATA": "Successful BFilmy response contained no matching screenings; no shows recorded for that venue/date.",
+    "API_ERROR": "The daily API request failed; this is not a no-show result."
+  }
+}
