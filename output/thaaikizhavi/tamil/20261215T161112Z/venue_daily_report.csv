@@ -1,0 +1,727 @@
+﻿movie,language,venue,date,gross,admits,shows,occupancy,total_seats,status
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-02-27,442690.0,2597,21,42.04,6177,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-02-28,710130.0,4214,24,63.04,6685,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-03-01,948880.0,5687,27,80.09,7101,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-03-02,358690.0,2117,20,35.34,5990,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-03-03,256960.0,1512,20,25.02,6042,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-03-04,277570.0,1637,20,27.09,6042,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-03-05,190520.0,1128,19,19.32,5840,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-03-06,260710.0,1593,19,29.51,5399,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-03-07,483590.0,3000,23,46.99,6384,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-03-08,699010.0,4427,23,68.19,6492,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-03-09,166830.0,1029,18,19.14,5377,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-03-10,129910.0,808,18,15.03,5377,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-03-11,115820.0,704,18,13.09,5377,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-03-12,111110.0,689,18,12.81,5377,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-03-13,153660.0,942,17,18.33,5140,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-03-14,272860.0,1671,20,28.98,5767,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-03-15,466000.0,2922,23,45.71,6393,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-03-16,90070.0,563,16,11.52,4887,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-03-17,64880.0,396,15,8.53,4644,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-03-18,142610.0,889,12,30.95,2872,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-03-19,151430.0,952,9,54.56,1745,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-03-20,114130.0,707,9,44.61,1585,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-03-21,192520.0,1200,9,75.66,1586,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-03-22,130100.0,793,6,67.78,1170,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-03-23,62530.0,378,5,43.6,867,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-03-24,26720.0,170,4,26.6,639,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-03-25,38320.0,242,5,28.34,854,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-03-26,31270.0,194,3,36.53,531,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-03-27,36570.0,233,3,52.01,448,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-03-28,56090.0,346,4,55.27,626,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-03-29,103290.0,617,4,88.9,694,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-03-30,26520.0,178,4,25.76,691,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-03-31,36620.0,242,4,29.48,821,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-04-01,24490.0,168,4,20.46,821,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-04-02,27630.0,190,4,24.45,777,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-04-03,44080.0,281,3,58.42,481,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-04-04,58450.0,352,4,47.57,740,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-04-05,78820.0,468,4,61.26,764,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-04-06,14510.0,102,4,14.66,696,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-04-07,19110.0,136,3,28.27,481,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-04-08,8390.0,57,3,10.59,538,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-04-09,7710.0,49,3,9.11,538,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-04-10,5070.0,31,1,21.38,145,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-04-11,2820.0,18,1,12.41,145,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-04-12,14880.0,88,1,60.69,145,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-04-13,1360.0,8,1,5.52,145,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-04-14,13890.0,79,1,54.48,145,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-04-15,6530.0,44,1,30.34,145,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-04-16,5520.0,36,1,24.83,145,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-04-17,1660.0,11,1,7.59,145,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-04-18,7060.0,44,1,30.34,145,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-04-19,20900.0,125,1,86.21,145,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-04-20,1740.0,12,1,8.28,145,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-04-21,4020.0,28,1,19.31,145,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-04-22,1840.0,12,1,8.28,145,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-04-23,18270.0,113,1,71.52,158,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-04-24,8650.0,56,1,38.62,145,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-04-25,7260.0,49,1,33.79,145,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-04-26,13300.0,81,1,55.86,145,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-04-27,3100.0,21,1,9.77,215,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-04-28,1630.0,12,1,8.28,145,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-04-29,1310.0,9,1,5.7,158,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-04-30,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-05-01,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-05-02,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-05-03,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-05-04,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-05-05,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-05-06,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-05-07,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-05-08,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-05-09,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-05-10,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-05-11,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-05-12,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-05-13,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-05-14,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-05-15,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-05-16,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-05-17,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-05-18,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-05-19,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-05-20,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-05-21,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-05-22,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-05-23,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-05-24,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-05-25,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-05-26,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-05-27,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-05-28,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-05-29,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-05-30,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-05-31,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-06-01,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-06-02,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-06-03,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-06-04,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-06-05,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-06-06,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-06-07,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-06-08,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-06-09,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-06-10,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-06-11,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-06-12,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-06-13,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-06-14,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-06-15,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-06-16,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-06-17,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-06-18,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-06-19,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-06-20,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-06-21,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-06-22,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-06-23,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-06-24,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-06-25,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-06-26,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Multiplex Tirupur,2026-06-27,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-02-27,201950.0,1200,17,29.96,4005,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-02-28,477230.0,2791,21,57.29,4872,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-03-01,499980.0,2933,22,58.16,5043,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-03-02,154820.0,927,18,22.07,4201,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-03-03,161880.0,950,14,28.22,3367,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-03-04,123060.0,728,14,21.51,3385,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-03-05,94160.0,558,15,15.2,3670,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-03-06,144200.0,838,15,22.95,3651,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-03-07,330350.0,1925,20,40.84,4713,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-03-08,427030.0,2501,22,49.19,5084,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-03-09,126510.0,737,16,19.32,3815,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-03-10,86030.0,508,16,13.32,3815,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-03-11,87660.0,510,15,14.18,3597,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-03-12,73760.0,432,15,12.01,3597,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-03-13,91280.0,537,15,15.13,3550,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-03-14,247990.0,1412,19,32.75,4311,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-03-15,279140.0,1626,18,38.17,4260,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-03-16,71190.0,424,15,12.44,3408,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-03-17,54950.0,319,15,8.88,3591,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-03-18,57320.0,332,9,19.89,1669,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-03-19,108620.0,638,8,51.08,1249,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-03-20,66880.0,399,7,35.69,1118,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-03-21,115820.0,693,5,91.42,758,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-03-22,121210.0,718,6,72.67,988,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-03-23,20910.0,125,4,18.6,672,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-03-24,21990.0,138,5,15.52,889,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-03-25,17250.0,111,4,15.08,736,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-03-26,21310.0,134,4,21.9,612,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-03-27,22930.0,140,3,29.85,469,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-03-28,73820.0,438,5,57.25,765,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-03-29,86250.0,512,5,64.4,795,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-03-30,26120.0,151,3,32.2,469,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-03-31,20030.0,114,4,17.87,638,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-04-01,12060.0,70,4,10.74,652,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-04-02,18600.0,106,4,17.46,607,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-04-03,29440.0,172,2,56.21,306,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-04-04,40940.0,245,3,56.32,435,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-04-05,50740.0,296,3,58.38,507,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-04-06,5900.0,36,2,12.77,282,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-04-07,10760.0,64,2,22.7,282,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-04-08,7760.0,45,2,15.96,282,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-04-09,17920.0,107,2,36.39,294,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-04-10,4320.0,24,1,17.02,141,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-04-11,13290.0,75,1,49.02,153,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-04-12,21340.0,128,1,90.78,141,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-04-13,8310.0,45,1,31.91,141,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-04-14,7730.0,43,1,30.5,141,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-04-15,3860.0,25,1,15.34,163,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-04-16,3180.0,21,1,12.88,163,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-04-17,4320.0,24,1,17.02,141,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-04-18,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-04-19,6000.0,32,1,22.7,141,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-04-20,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-04-21,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-04-22,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-04-23,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-04-24,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-04-25,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-04-26,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-04-27,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-04-28,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-04-29,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-04-30,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-05-01,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-05-02,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-05-03,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-05-04,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-05-05,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-05-06,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-05-07,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-05-08,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-05-09,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-05-10,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-05-11,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-05-12,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-05-13,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-05-14,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-05-15,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-05-16,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-05-17,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-05-18,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-05-19,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-05-20,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-05-21,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-05-22,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-05-23,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-05-24,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-05-25,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-05-26,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-05-27,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-05-28,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-05-29,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-05-30,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-05-31,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-06-01,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-06-02,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-06-03,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-06-04,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-06-05,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-06-06,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-06-07,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-06-08,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-06-09,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-06-10,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-06-11,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-06-12,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-06-13,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-06-14,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-06-15,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-06-16,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-06-17,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-06-18,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-06-19,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-06-20,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-06-21,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-06-22,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-06-23,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-06-24,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-06-25,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-06-26,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Erode,2026-06-27,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-02-27,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-02-28,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-03-01,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-03-02,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-03-03,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-03-04,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-03-05,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-03-06,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-03-07,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-03-08,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-03-09,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-03-10,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-03-11,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-03-12,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-03-13,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-03-14,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-03-15,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-03-16,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-03-17,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-03-18,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-03-19,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-03-20,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-03-21,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-03-22,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-03-23,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-03-24,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-03-25,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-03-26,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-03-27,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-03-28,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-03-29,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-03-30,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-03-31,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-04-01,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-04-02,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-04-03,13860.0,91,2,30.33,300,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-04-04,27220.0,190,3,28.66,663,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-04-05,31670.0,201,3,31.07,647,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-04-06,3000.0,18,2,5.36,336,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-04-07,3900.0,26,2,7.74,336,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-04-08,640.0,4,2,1.19,336,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-04-09,8680.0,58,2,23.48,247,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-04-10,2200.0,13,1,16.46,79,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-04-11,0.0,0,1,0.0,168,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-04-12,3160.0,20,1,25.32,79,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-04-13,2000.0,12,1,15.19,79,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-04-14,1050.0,7,1,3.17,221,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-04-15,2160.0,18,1,22.78,79,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-04-16,2240.0,13,1,16.46,79,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-04-17,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-04-18,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-04-19,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-04-20,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-04-21,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-04-22,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-04-23,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-04-24,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-04-25,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-04-26,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-04-27,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-04-28,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-04-29,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-04-30,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-05-01,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-05-02,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-05-03,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-05-04,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-05-05,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-05-06,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-05-07,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-05-08,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-05-09,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-05-10,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-05-11,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-05-12,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-05-13,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-05-14,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-05-15,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-05-16,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-05-17,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-05-18,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-05-19,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-05-20,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-05-21,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-05-22,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-05-23,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-05-24,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-05-25,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-05-26,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-05-27,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-05-28,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-05-29,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-05-30,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-05-31,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-06-01,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-06-02,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-06-03,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-06-04,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-06-05,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-06-06,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-06-07,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-06-08,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-06-09,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-06-10,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-06-11,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-06-12,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-06-13,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-06-14,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-06-15,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-06-16,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-06-17,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-06-18,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-06-19,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-06-20,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-06-21,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-06-22,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-06-23,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-06-24,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-06-25,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-06-26,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Pollachi,2026-06-27,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-02-27,8110.0,59,5,4.95,1191,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-02-28,50360.0,371,7,25.41,1460,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-03-01,71220.0,518,10,30.6,1693,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-03-02,0.0,0,6,0.0,1284,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-03-03,11070.0,79,6,6.15,1284,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-03-04,8830.0,65,6,5.06,1284,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-03-05,10370.0,74,6,5.76,1284,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-03-06,13800.0,99,7,6.97,1420,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-03-07,43700.0,316,8,20.95,1508,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-03-08,39660.0,283,9,15.64,1809,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-03-09,7870.0,55,7,3.87,1420,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-03-10,6840.0,49,7,3.45,1420,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-03-11,6200.0,44,7,3.1,1420,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-03-12,5340.0,38,7,2.68,1420,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-03-13,7580.0,55,5,4.79,1148,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-03-14,38060.0,278,7,19.58,1420,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-03-15,33000.0,239,9,14.97,1596,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-03-16,2790.0,19,6,1.81,1050,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-03-17,4360.0,32,6,3.05,1050,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-03-18,10670.0,79,5,12.5,632,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-03-19,6520.0,48,4,13.64,352,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-03-20,4910.0,35,4,8.79,398,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-03-21,22700.0,168,4,42.21,398,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-03-22,32920.0,215,4,63.99,336,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-03-23,1170.0,9,3,3.57,252,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-03-24,3100.0,22,3,8.73,252,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-03-25,3060.0,22,3,8.73,252,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-03-26,1750.0,13,3,5.16,252,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-03-27,6670.0,47,2,21.96,214,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-03-28,4250.0,31,2,18.45,168,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-03-29,7830.0,57,3,19.13,298,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-03-30,2240.0,16,2,9.52,168,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-03-31,3620.0,26,2,15.48,168,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-04-01,1440.0,10,2,5.95,168,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-04-02,600.0,4,2,2.38,168,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-04-03,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-04-04,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-04-05,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-04-06,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-04-07,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-04-08,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-04-09,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-04-10,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-04-11,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-04-12,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-04-13,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-04-14,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-04-15,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-04-16,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-04-17,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-04-18,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-04-19,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-04-20,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-04-21,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-04-22,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-04-23,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-04-24,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-04-25,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-04-26,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-04-27,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-04-28,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-04-29,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-04-30,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-05-01,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-05-02,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-05-03,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-05-04,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-05-05,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-05-06,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-05-07,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-05-08,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-05-09,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-05-10,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-05-11,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-05-12,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-05-13,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-05-14,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-05-15,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-05-16,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-05-17,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-05-18,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-05-19,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-05-20,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-05-21,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-05-22,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-05-23,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-05-24,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-05-25,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-05-26,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-05-27,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-05-28,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-05-29,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-05-30,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-05-31,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-06-01,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-06-02,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-06-03,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-06-04,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-06-05,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-06-06,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-06-07,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-06-08,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-06-09,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-06-10,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-06-11,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-06-12,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-06-13,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-06-14,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-06-15,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-06-16,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-06-17,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-06-18,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-06-19,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-06-20,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-06-21,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-06-22,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-06-23,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-06-24,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-06-25,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-06-26,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Dharapuram,2026-06-27,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-02-27,82800.0,606,7,24.61,2462,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-02-28,175100.0,1289,7,52.36,2462,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-03-01,244880.0,1805,9,58.47,3087,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-03-02,55650.0,405,6,18.07,2241,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-03-03,56860.0,412,6,18.38,2241,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-03-04,55380.0,402,7,16.33,2462,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-03-05,44510.0,322,7,13.08,2462,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-03-06,78500.0,572,7,23.23,2462,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-03-07,162360.0,1196,7,48.58,2462,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-03-08,213150.0,1561,9,50.57,3087,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-03-09,31600.0,224,6,10.0,2241,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-03-10,33170.0,241,7,9.79,2462,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-03-11,30180.0,222,7,9.02,2462,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-03-12,30090.0,213,7,8.65,2462,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-03-13,37460.0,272,6,12.14,2241,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-03-14,91850.0,662,7,26.89,2462,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-03-15,121640.0,887,8,33.06,2683,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-03-16,19740.0,144,6,6.43,2241,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-03-17,22160.0,156,6,6.96,2241,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-03-18,27530.0,199,7,8.73,2279,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-03-19,47150.0,344,5,23.39,1471,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-03-20,13470.0,99,3,14.93,663,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-03-21,2650.0,19,1,8.6,221,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-03-22,28000.0,213,1,96.38,221,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-03-23,8060.0,58,1,26.24,221,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-03-24,5490.0,41,1,18.55,221,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-03-25,1250.0,9,1,4.07,221,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-03-26,2680.0,20,1,9.05,221,DATA_FOUND
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-03-27,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-03-28,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-03-29,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-03-30,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-03-31,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-04-01,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-04-02,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-04-03,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-04-04,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-04-05,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-04-06,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-04-07,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-04-08,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-04-09,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-04-10,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-04-11,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-04-12,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-04-13,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-04-14,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-04-15,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-04-16,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-04-17,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-04-18,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-04-19,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-04-20,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-04-21,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-04-22,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-04-23,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-04-24,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-04-25,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-04-26,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-04-27,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-04-28,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-04-29,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-04-30,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-05-01,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-05-02,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-05-03,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-05-04,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-05-05,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-05-06,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-05-07,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-05-08,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-05-09,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-05-10,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-05-11,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-05-12,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-05-13,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-05-14,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-05-15,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-05-16,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-05-17,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-05-18,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-05-19,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-05-20,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-05-21,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-05-22,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-05-23,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-05-24,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-05-25,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-05-26,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-05-27,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-05-28,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-05-29,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-05-30,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-05-31,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-06-01,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-06-02,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-06-03,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-06-04,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-06-05,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-06-06,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-06-07,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-06-08,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-06-09,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-06-10,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-06-11,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-06-12,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-06-13,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-06-14,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-06-15,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-06-16,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-06-17,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-06-18,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-06-19,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-06-20,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-06-21,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-06-22,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-06-23,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-06-24,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-06-25,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-06-26,,,,,,NO_DATA
+thaaikizhavi,Tamil,Sri Sakthi Cinemas Kavundampalayam,2026-06-27,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-02-27,57520.0,429,8,25.57,1678,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-02-28,154800.0,1144,10,54.74,2090,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-03-01,144620.0,1076,10,48.64,2212,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-03-02,51710.0,384,8,21.33,1800,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-03-03,37790.0,271,7,17.16,1579,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-03-04,23960.0,181,7,11.46,1579,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-03-05,25320.0,184,7,11.65,1579,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-03-06,51180.0,375,8,21.28,1762,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-03-07,120870.0,880,10,42.88,2052,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-03-08,144210.0,1061,14,37.49,2830,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-03-09,30240.0,221,9,11.59,1907,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-03-10,21200.0,156,9,8.18,1907,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-03-11,30700.0,223,9,11.69,1907,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-03-12,24590.0,181,9,9.49,1907,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-03-13,28800.0,212,9,10.69,1983,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-03-14,107390.0,782,10,37.42,2090,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-03-15,98620.0,737,12,30.48,2418,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-03-16,18090.0,138,9,7.24,1907,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-03-17,11470.0,83,9,4.35,1907,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-03-18,25980.0,194,8,12.47,1556,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-03-19,41680.0,304,6,34.94,870,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-03-20,32280.0,234,6,26.9,870,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-03-21,40790.0,308,3,65.12,473,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-03-22,42030.0,323,2,98.48,328,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-03-23,9010.0,67,4,10.84,618,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-03-24,5280.0,40,4,6.47,618,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-03-25,14250.0,105,4,16.99,618,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-03-26,9540.0,69,2,21.04,328,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-03-27,9500.0,68,2,20.73,328,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-03-28,20910.0,152,2,46.34,328,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-03-29,32890.0,243,2,74.09,328,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-03-30,3290.0,25,2,7.62,328,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-03-31,5980.0,42,2,12.8,328,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-04-01,1250.0,9,2,2.74,328,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-04-02,3620.0,26,2,7.93,328,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-04-03,16350.0,117,2,26.0,450,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-04-04,17340.0,124,2,33.88,366,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-04-05,14050.0,105,2,28.69,366,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-04-06,5110.0,37,2,11.28,328,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-04-07,5780.0,43,2,13.11,328,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-04-08,2960.0,22,2,6.71,328,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-04-09,0.0,0,2,0.0,328,DATA_FOUND
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-04-10,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-04-11,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-04-12,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-04-13,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-04-14,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-04-15,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-04-16,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-04-17,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-04-18,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-04-19,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-04-20,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-04-21,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-04-22,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-04-23,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-04-24,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-04-25,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-04-26,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-04-27,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-04-28,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-04-29,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-04-30,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-05-01,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-05-02,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-05-03,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-05-04,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-05-05,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-05-06,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-05-07,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-05-08,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-05-09,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-05-10,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-05-11,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-05-12,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-05-13,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-05-14,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-05-15,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-05-16,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-05-17,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-05-18,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-05-19,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-05-20,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-05-21,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-05-22,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-05-23,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-05-24,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-05-25,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-05-26,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-05-27,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-05-28,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-05-29,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-05-30,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-05-31,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-06-01,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-06-02,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-06-03,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-06-04,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-06-05,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-06-06,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-06-07,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-06-08,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-06-09,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-06-10,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-06-11,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-06-12,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-06-13,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-06-14,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-06-15,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-06-16,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-06-17,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-06-18,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-06-19,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-06-20,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-06-21,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-06-22,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-06-23,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-06-24,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-06-25,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-06-26,,,,,,NO_DATA
+thaaikizhavi,Tamil,Zeon Cinemas Gobichettipalayam,2026-06-27,,,,,,NO_DATA
