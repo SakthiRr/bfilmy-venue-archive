@@ -85,6 +85,28 @@ def main():
         if re.search(r"(api|json|daily|data|graphql|supabase|firebase)", clean, re.I):
             candidates.add(urljoin(final_url, clean))
 
+    # Download same-origin JavaScript bundles and inspect likely data-loading references.
+    script_reports = []
+    for index, script_url in enumerate(sorted(set(parser.scripts)), start=1):
+        report = {"url": script_url, "status": None, "error": None, "saved_as": None, "resource_candidates": []}
+        try:
+            script_req = Request(script_url, headers={"User-Agent": "Mozilla/5.0 (compatible; BFilmy-Venue-Archive/1.0)"})
+            with urlopen(script_req, timeout=45) as response:
+                script_body = response.read()
+                report["status"] = response.status
+            script_text = script_body.decode("utf-8", errors="replace")
+            report["resource_candidates"] = sorted(set(
+                urljoin(script_url, item.rstrip("\\");,]"))
+                for item in re.findall(r"""(?:https?:)?//[^\\s"'<>\\\\]+|(?:/|\\.\\./)[^\\s"'<>\\\\]+""", script_text)
+                if re.search(r"(api|json|daily|data|graphql|supabase|firebase|\.json)", item, re.I)
+            ))
+            report["text_length"] = len(script_text)
+            report["saved_as"] = f"script_{index}.js"
+            (Path(args.output_dir) / report["saved_as"]).write_text(script_text, encoding="utf-8")
+        except Exception as exc:
+            report["error"] = f"{type(exc).__name__}: {exc}"
+        script_reports.append(report)
+
     out = Path(args.output_dir)
     out.mkdir(parents=True, exist_ok=True)
     (out / "page.html").write_text(html, encoding="utf-8")
