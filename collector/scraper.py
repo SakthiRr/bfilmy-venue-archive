@@ -32,13 +32,14 @@ def fetch_day(day):
                     raise ValueError("API JSON did not contain a data array")
                 return url, rows, None
         except HTTPError as exc:
-            if exc.code == 404:
-                return url, [], "HTTP_404"
+            # A daily file may be published late; retry 404 briefly before
+            # classifying it as an upstream missing-file error.
             error = f"HTTP_{exc.code}"
         except (URLError, TimeoutError, json.JSONDecodeError, ValueError) as exc:
             error = f"{type(exc).__name__}: {exc}"
         if attempt < 2:
-            time.sleep(2 * (attempt + 1))
+            delay = (5 * (attempt + 1)) if error == "HTTP_404" else (2 * (attempt + 1))
+            time.sleep(delay)
     return url, [], error
 LANGUAGES = ("Tamil", "Hindi", "Telugu", "Kannada", "Malayalam", "Punjabi", "Bengali", "Bhojpuri", "Marathi", "Gujarati", "English")
 def canonical_language(value):
