@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """BFilmy daily API collector for movie/venue/date advance-sales archives."""
 from __future__ import annotations
-import argparse, csv, json, re, sys, time, unicodedata
+import argparse, csv, hashlib, json, re, sys, time, unicodedata
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.error import HTTPError, URLError
@@ -166,7 +166,15 @@ def main():
                     matches.append({
                         "date":day, "requested_venue":requested, "source_venue":row.get("venue"),
                         "city":row.get("city"), "movie":row.get("movie"), "language":language, "session_id":row.get("session_id"),
-                        "time":row.get("time"), "sold":as_number(row.get("sold")),
+                        "time":row.get("time"), "audi":row.get("audi"),
+                        "identifier_status":"SESSION_ID_PRESENT" if str(row.get("session_id") or "").strip() else "MISSING_SESSION_ID",
+                        "screening_key":(
+                            f"session:{str(row.get('session_id')).strip()}"
+                            if str(row.get("session_id") or "").strip()
+                            else f"fallback:{str(row.get('time') or '').strip()}:{str(row.get('audi') or '').strip()}"
+                        ),
+                        "source_fingerprint":hashlib.sha256(json.dumps(row,sort_keys=True,ensure_ascii=False,separators=(",",":")).encode("utf-8")).hexdigest(),
+                        "sold":as_number(row.get("sold")),
                         "gross":as_number(row.get("gross")), "total_seats":as_number(row.get("totalSeats")),
                         "source_occupancy":row.get("occupancy"), "api_url":api_url
                     })
@@ -186,6 +194,39 @@ def main():
         daily_summary.append({"date":day,"api_url":api_url,"api_records":len(records),"matched_screenings":len(matches),"diagnostic_title_rows_all_languages":diagnostic_title_rows,"error":error})
         print(f"[{index}/{len(days)}] {day}: {len(records)} API records, {len(matches)} target screenings" + (f" ({error})" if error else ""))
         time.sleep(0.15)
+    # Identifier diagnostics only: never discard or merge source rows.
+    session_groups = {}
+    fingerprint_groups = {}
+    missing_session_id_records = 0
+    for item in all_matches:
+        if item["identifier_status"] == "MISSING_SESSION_ID":
+            missing_session_id_records += 1
+        else:
+            group_key = (item["date"], item["requested_venue"], str(item["session_id"]).strip())
+            session_groups.setdefault(group_key, []).append(item)
+        fingerprint_groups.setdefault(item["source_fingerprint"], []).append(item)
+    reused_session_ids = [
+        {"date": key[0], "requested_venue": key[1], "session_id": key[2],
+         "records": len(items), "times": sorted({str(x.get("time") or "") for x in items})}
+        for key, items in session_groups.items() if len(items) > 1
+    ]
+    exact_duplicate_source_groups = [
+        {"fingerprint": key, "records": len(items),
+         "date": items[0]["date"], "requested_venue": items[0]["requested_venue"],
+         "time": items[0].get("time"), "audi": items[0].get("audi")}
+        for key, items in fingerprint_groups.items() if len(items) > 1
+    ]
+    identifier_diagnostics = {
+        "matched_records": len(all_matches),
+        "session_id_present_records": len(all_matches) - missing_session_id_records,
+        "missing_session_id_records": missing_session_id_records,
+        "reused_session_id_groups": reused_session_ids,
+        "exact_duplicate_source_groups": exact_duplicate_source_groups,
+        "note": "Diagnostics only. No source records are removed, merged, or excluded from totals."
+    }
+    (out/"screening_identifier_diagnostics.json").write_text(
+        json.dumps(identifier_diagnostics,ensure_ascii=False,indent=2),encoding="utf-8"
+    )
     report = []
     api_error_dates = {item["date"] for item in errors}
     for venue in venues:
@@ -219,6 +260,8 @@ def main():
     api_error_rows=sum(r["status"]=="API_ERROR" for r in report)
     summary={"movie":movie,"language":language,"page_url":page_url,"api_root":API_ROOT,"venues":venues,"release_date":release_date,"from_date":start,"to_date":end,
              "days_requested":len(days),"days_api_errors":len(errors),"api_records_matched":len(all_matches),"diagnostic_title_rows_all_languages":sum(d["title_rows_all_languages"] for d in source_diagnostics),
+             "session_id_present_records":len(all_matches)-missing_session_id_records,"missing_session_id_records":missing_session_id_records,
+             "reused_session_id_groups":len(reused_session_ids),"exact_duplicate_source_groups":len(exact_duplicate_source_groups),
              "report_rows":len(report),"data_found":found,"no_data":no_data,"api_error_rows":api_error_rows,
              "aggregation":{"shows":"number of matching screening records","admits":"sum of sold tickets",
                             "gross":"sum of screening gross","occupancy":"sum sold / sum totalSeats * 100",
