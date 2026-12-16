@@ -1,0 +1,29 @@
+{
+  "matched_records": 1032,
+  "session_id_present_records": 1032,
+  "missing_session_id_records": 0,
+  "reused_session_id_groups": [
+    {
+      "date": "2026-11-17",
+      "requested_venue": "Sri Sakthi Cinemas Multiplex Tirupur",
+      "session_id": "193830",
+      "records": 2,
+      "times": [
+        "06:30 PM",
+        "06:40 PM"
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "requested_venue": "Sri Sakthi Cinemas Multiplex Tirupur",
+      "session_id": "194491",
+      "records": 2,
+      "times": [
+        "07:25 PM",
+        "07:35 PM"
+      ]
+    }
+  ],
+  "exact_duplicate_source_groups": [],
+  "note": "Diagnostics only. No source records are removed, merged, or excluded from totals."
+}
