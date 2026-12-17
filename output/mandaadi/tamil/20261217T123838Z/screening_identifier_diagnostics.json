@@ -1,0 +1,58 @@
+{
+  "matched_records": 1238,
+  "session_id_present_records": 1238,
+  "missing_session_id_records": 0,
+  "reused_session_id_groups": [
+    {
+      "date": "2026-09-11",
+      "requested_venue": "Sri Sakthi Cinemas Multiplex Tirupur",
+      "session_id": "189747",
+      "records": 2,
+      "times": [
+        "03:35 PM",
+        "03:40 PM"
+      ]
+    },
+    {
+      "date": "2026-09-12",
+      "requested_venue": "Zeon Cinemas Gobichettipalayam",
+      "session_id": "49244",
+      "records": 2,
+      "times": [
+        "05:00 PM",
+        "05:05 PM"
+      ]
+    },
+    {
+      "date": "2026-09-24",
+      "requested_venue": "Sri Sakthi Cinemas Multiplex Tirupur",
+      "session_id": "190455",
+      "records": 2,
+      "times": [
+        "02:25 PM",
+        "02:30 PM"
+      ]
+    },
+    {
+      "date": "2026-09-27",
+      "requested_venue": "Sri Sakthi Cinemas Multiplex Tirupur",
+      "session_id": "190697",
+      "records": 2,
+      "times": [
+        "01:05 PM"
+      ]
+    },
+    {
+      "date": "2026-10-02",
+      "requested_venue": "Zeon Cinemas Gobichettipalayam",
+      "session_id": "49652",
+      "records": 2,
+      "times": [
+        "11:25 AM",
+        "11:35 AM"
+      ]
+    }
+  ],
+  "exact_duplicate_source_groups": [],
+  "note": "Diagnostics only. No source records are removed, merged, or excluded from totals."
+}
