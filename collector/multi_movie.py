@@ -49,7 +49,7 @@ def main() -> int:
     venue_arg = "\\n".join(venues)
     failed = []
     for index, (movie, language, start, end) in enumerate(jobs, 1):
-        print(f"\\n{'=' * 72}\\nMOVIE {index}/{len(jobs)}: {movie} | {language} | {start} to {end}\\n{'=' * 72}", flush=True)
+        print(f"\n{'=' * 72}\nMOVIE {index}/{len(jobs)}: {movie} | {language} | {start} to {end}\n{'=' * 72}", flush=True)
         command = [
             sys.executable, "collector/scraper.py",
             "--movie", movie,
@@ -75,7 +75,7 @@ def main() -> int:
     }
     import json
     Path("output/multi_movie_run_summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
-    print("\\nMULTI_MOVIE_SUMMARY=" + json.dumps(summary, ensure_ascii=False), flush=True)
+    print("\nMULTI_MOVIE_SUMMARY=" + json.dumps(summary, ensure_ascii=False), flush=True)
     return 1 if failed else 0
 
 if __name__ == "__main__":
