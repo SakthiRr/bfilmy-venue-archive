@@ -1,0 +1,33 @@
+{
+  "matched_records": 80,
+  "session_id_present_records": 0,
+  "missing_session_id_records": 80,
+  "reused_session_id_groups": [],
+  "exact_duplicate_source_groups": [
+    {
+      "fingerprint": "c25819085935c083dadab3712081bc5ed255deb98027db4a1c12cfb64b6426d4",
+      "records": 2,
+      "date": "2026-07-15",
+      "requested_venue": "vasu theatre kumbakonam",
+      "time": "11:15 AM",
+      "audi": "VASU THEATRE KUMBAKONAM"
+    },
+    {
+      "fingerprint": "b7cf3cab4f6d0960206186ed00cef4ac8534c04501271440d20419df7195dbc0",
+      "records": 2,
+      "date": "2026-07-21",
+      "requested_venue": "vasu theatre kumbakonam",
+      "time": "11:15 AM",
+      "audi": "VASU THEATRE KUMBAKONAM"
+    },
+    {
+      "fingerprint": "694dc48d2fd02571862129ac21e60949e1a5f7d22f0a976a978bad2b3f89bbfa",
+      "records": 2,
+      "date": "2026-07-22",
+      "requested_venue": "vasu theatre kumbakonam",
+      "time": "11:15 AM",
+      "audi": "VASU THEATRE KUMBAKONAM"
+    }
+  ],
+  "note": "Diagnostics only. No source records are removed, merged, or excluded from totals."
+}

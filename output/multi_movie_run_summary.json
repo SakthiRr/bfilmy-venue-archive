@@ -1,0 +1,75 @@
+{
+  "movies_requested": 10,
+  "movies_succeeded": 10,
+  "movies_failed": [],
+  "movies": [
+    {
+      "movie": "Jailer 2",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-17"
+    },
+    {
+      "movie": "Youth",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-17"
+    },
+    {
+      "movie": "Thaai Kizhavi",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-17"
+    },
+    {
+      "movie": "Blast",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-17"
+    },
+    {
+      "movie": "DC",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-17"
+    },
+    {
+      "movie": "Idhayam Murali",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-17"
+    },
+    {
+      "movie": "Parasakthi",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-17"
+    },
+    {
+      "movie": "Spider-Man: Brand New Day",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-17"
+    },
+    {
+      "movie": "Kara",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-17"
+    },
+    {
+      "movie": "Baththa",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-17"
+    }
+  ],
+  "common_date_range": {
+    "from": "2026-01-01",
+    "to": "2026-12-17"
+  },
+  "venues": [
+    "vasu theatre kumbakonam"
+  ],
+  "source": "BFilmy daily JSON feed only"
+}

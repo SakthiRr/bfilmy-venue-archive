@@ -1,0 +1,41 @@
+{
+  "matched_records": 116,
+  "session_id_present_records": 0,
+  "missing_session_id_records": 116,
+  "reused_session_id_groups": [],
+  "exact_duplicate_source_groups": [
+    {
+      "fingerprint": "fdf87c8d8483b3c67ed10207738051b022ff4973c5d9e08b22d2ca8eec122bce",
+      "records": 2,
+      "date": "2026-05-29",
+      "requested_venue": "vasu theatre kumbakonam",
+      "time": "10:15 PM",
+      "audi": "VASU THEATRE KUMBAKONAM"
+    },
+    {
+      "fingerprint": "74e7519f40fb1cb4aeaed381779c426208bb886e9396c456d47b0db583fd24ed",
+      "records": 2,
+      "date": "2026-05-29",
+      "requested_venue": "vasu theatre kumbakonam",
+      "time": "11:15 AM",
+      "audi": "VASU THEATRE KUMBAKONAM"
+    },
+    {
+      "fingerprint": "902fde47be9e2809d4ad5de41aa56c602d48b6f90169a7706889c291a22fdf8d",
+      "records": 2,
+      "date": "2026-06-09",
+      "requested_venue": "vasu theatre kumbakonam",
+      "time": "06:15 PM",
+      "audi": "VASU THEATRE KUMBAKONAM"
+    },
+    {
+      "fingerprint": "2143e198da080e60d00cdaa789660e781875d28b207cc2457bf1ecf2d45dc649",
+      "records": 2,
+      "date": "2026-06-18",
+      "requested_venue": "vasu theatre kumbakonam",
+      "time": "02:30 PM",
+      "audi": "VASU THEATRE KUMBAKONAM"
+    }
+  ],
+  "note": "Diagnostics only. No source records are removed, merged, or excluded from totals."
+}

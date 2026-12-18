@@ -1,0 +1,65 @@
+{
+  "matched_records": 72,
+  "session_id_present_records": 0,
+  "missing_session_id_records": 72,
+  "reused_session_id_groups": [],
+  "exact_duplicate_source_groups": [
+    {
+      "fingerprint": "3d844d9f0274e0cdf59e85ee6c41529ef4f340ee5426801258d827e1c7b5963d",
+      "records": 4,
+      "date": "2026-01-18",
+      "requested_venue": "vasu theatre kumbakonam",
+      "time": "10:15 PM",
+      "audi": "Vasu Theatre - Kumbakonam"
+    },
+    {
+      "fingerprint": "d98fd56e1326d013846352b5c2e82547a4a439f5118555d260c761e17032f845",
+      "records": 2,
+      "date": "2026-01-19",
+      "requested_venue": "vasu theatre kumbakonam",
+      "time": "06:15 PM",
+      "audi": "Vasu Theatre - Kumbakonam"
+    },
+    {
+      "fingerprint": "ed0f6ba54db960c1abc7c738c5af2500fb63b7e4bad7a1b217a8cf0de37a31c3",
+      "records": 2,
+      "date": "2026-01-20",
+      "requested_venue": "vasu theatre kumbakonam",
+      "time": "02:30 PM",
+      "audi": "Vasu Theatre - Kumbakonam"
+    },
+    {
+      "fingerprint": "1467ebacf03932786c024d826b11b1d847aaa89fb4469ce6bebb6971558fca08",
+      "records": 6,
+      "date": "2026-01-23",
+      "requested_venue": "vasu theatre kumbakonam",
+      "time": "10:15 PM",
+      "audi": "Vasu Theatre - Kumbakonam"
+    },
+    {
+      "fingerprint": "e6675a62f2f3daec5b0f92c33d172e19c28cf5d6b51bc39e1fb150234b1b5655",
+      "records": 3,
+      "date": "2026-01-27",
+      "requested_venue": "vasu theatre kumbakonam",
+      "time": "02:30 PM",
+      "audi": "Vasu Theatre - Kumbakonam"
+    },
+    {
+      "fingerprint": "64c9ad188d34459650d0dd3bafb1e28b1a684a76006da96ccf4ff36f28652979",
+      "records": 3,
+      "date": "2026-01-27",
+      "requested_venue": "vasu theatre kumbakonam",
+      "time": "06:15 PM",
+      "audi": "Vasu Theatre - Kumbakonam"
+    },
+    {
+      "fingerprint": "4c72cd29aa3975cfc0c89d99a05ec656d0700fa23b2682b0087368e1efcf9d20",
+      "records": 3,
+      "date": "2026-01-27",
+      "requested_venue": "vasu theatre kumbakonam",
+      "time": "11:15 AM",
+      "audi": "Vasu Theatre - Kumbakonam"
+    }
+  ],
+  "note": "Diagnostics only. No source records are removed, merged, or excluded from totals."
+}
