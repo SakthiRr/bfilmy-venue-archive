@@ -67,3 +67,29 @@ output/
 ```
 
 The collector uses Python's standard library; no browser or paid API key is required.
+
+
+## Multi-movie collection (new)
+
+Use **Actions → BFilmy Multi-Movie Venue Extractor → Run workflow** to collect several movies in one manual run. No movie page URLs or movie IDs are needed: the collector filters the BFilmy daily JSON feed directly by each supplied movie title and language.
+
+Enter one movie per line in this exact format:
+
+```text
+Movie Name | Language | YYYY-MM-DD | YYYY-MM-DD
+```
+
+Example:
+
+```text
+King | Hindi | 2026-12-18 | 2026-12-24
+Jana Nayagan | Tamil | 2026-07-23 | 2026-12-18
+Ramayana | Hindi | 2026-11-05 | 2026-12-18
+```
+
+- Up to 10 movie/language entries per workflow run.
+- Each movie can have its own date range (maximum 371 days).
+- Leave the venues input blank to use the six saved Sri Sakthi/Zeon venues, or enter up to 15 custom venue names, one per line.
+- Each movie is collected separately and gets its own dated report folder under `output/<movie>/<language>/`.
+- If one movie fails, the runner continues with the remaining movies, uploads all generated reports, and marks the workflow failed so the problem is visible.
+- BFilmy's daily JSON feed remains the only data source. No page URL copying, external source substitution, or scheduled runs are used.
