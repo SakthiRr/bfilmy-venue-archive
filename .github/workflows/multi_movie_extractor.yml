@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       movies:
-        description: "One movie per line: Movie Name | Language | From YYYY-MM-DD | To YYYY-MM-DD (max 10)"
+        description: "One movie per line: Movie Name | Language. Dates are detected automatically from BFilmy daily records (max 10)"
         required: true
         type: string
       venues:
