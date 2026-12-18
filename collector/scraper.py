@@ -22,7 +22,16 @@ def calendar_days(start, end):
 def fetch_day(day):
     dt = date.fromisoformat(day)
     url = f"{API_ROOT}/{dt.year}/{dt:%m-%d}_finaldetailed.json"
+    cache_dir = Path(__import__("os").environ.get("BFILMY_CACHE_DIR", ""))
+    cache_file = cache_dir / f"{day}.json" if str(cache_dir) not in {"", "."} else None
+    if cache_file and cache_file.exists():
+        try:
+            cached = json.loads(cache_file.read_text(encoding="utf-8"))
+            return cached["url"], cached.get("rows", []), cached.get("error")
+        except (OSError, KeyError, json.JSONDecodeError):
+            pass
     req = Request(url, headers={"User-Agent":"BFilmy-Venue-Archive/1.0","Accept":"application/json"})
+    error = "UNKNOWN_ERROR"
     for attempt in range(3):
         try:
             with urlopen(req, timeout=45) as response:
@@ -30,7 +39,8 @@ def fetch_day(day):
                 rows = payload.get("data") if isinstance(payload, dict) else None
                 if not isinstance(rows, list):
                     raise ValueError("API JSON did not contain a data array")
-                return url, rows, None
+                error = None
+                break
         except HTTPError as exc:
             # A daily file may be published late; retry 404 briefly before
             # classifying it as an upstream missing-file error.
@@ -40,7 +50,11 @@ def fetch_day(day):
         if attempt < 2:
             delay = (5 * (attempt + 1)) if error == "HTTP_404" else (2 * (attempt + 1))
             time.sleep(delay)
-    return url, [], error
+    if cache_file:
+        cache_file.parent.mkdir(parents=True, exist_ok=True)
+        cache_file.write_text(json.dumps({"url": url, "rows": rows if error is None else [], "error": error}),
+                              encoding="utf-8")
+    return url, rows if error is None else [], error
 LANGUAGES = ("Tamil", "Hindi", "Telugu", "Kannada", "Malayalam", "Punjabi", "Bengali", "Bhojpuri", "Marathi", "Gujarati", "English")
 def canonical_language(value):
     raw = str(value or "").strip()
