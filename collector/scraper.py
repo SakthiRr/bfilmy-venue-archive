@@ -27,7 +27,11 @@ def fetch_day(day, attempts=3):
     if cache_file and cache_file.exists():
         try:
             cached = json.loads(cache_file.read_text(encoding="utf-8"))
-            return cached["url"], cached.get("rows", []), cached.get("error")
+            # Discovery makes one quick attempt per date. If a date with an
+            # error falls inside a movie's final report range, retry it using
+            # the normal collector retry policy.
+            if not cached.get("error") or attempts == 1:
+                return cached["url"], cached.get("rows", []), cached.get("error")
         except (OSError, KeyError, json.JSONDecodeError):
             pass
     req = Request(url, headers={"User-Agent":"BFilmy-Venue-Archive/1.0","Accept":"application/json"})
