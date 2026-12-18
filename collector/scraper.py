@@ -19,7 +19,7 @@ def calendar_days(start, end):
     while a <= b:
         yield a.isoformat()
         a += timedelta(days=1)
-def fetch_day(day):
+def fetch_day(day, attempts=3):
     dt = date.fromisoformat(day)
     url = f"{API_ROOT}/{dt.year}/{dt:%m-%d}_finaldetailed.json"
     cache_dir = Path(__import__("os").environ.get("BFILMY_CACHE_DIR", ""))
@@ -32,7 +32,7 @@ def fetch_day(day):
             pass
     req = Request(url, headers={"User-Agent":"BFilmy-Venue-Archive/1.0","Accept":"application/json"})
     error = "UNKNOWN_ERROR"
-    for attempt in range(3):
+    for attempt in range(attempts):
         try:
             with urlopen(req, timeout=45) as response:
                 payload = json.loads(response.read().decode("utf-8"))
@@ -47,7 +47,7 @@ def fetch_day(day):
             error = f"HTTP_{exc.code}"
         except (URLError, TimeoutError, json.JSONDecodeError, ValueError) as exc:
             error = f"{type(exc).__name__}: {exc}"
-        if attempt < 2:
+        if attempt < attempts - 1:
             delay = (5 * (attempt + 1)) if error == "HTTP_404" else (2 * (attempt + 1))
             time.sleep(delay)
     if cache_file:
