@@ -69,7 +69,7 @@ def main() -> int:
     scanned = 0
     while day <= today:
         day_text = day.isoformat()
-        _url, rows, error = fetch_day(day_text)
+        _url, rows, error = fetch_day(day_text, attempts=1)
         scanned += 1
         if error:
             for job in jobs:
@@ -137,7 +137,7 @@ def main() -> int:
             "scan_to": today.isoformat(),
             "days_scanned": scanned,
             "lookback_days": LOOKBACK_DAYS,
-            "note": "This is the earliest matching date found in the scanned BFilmy data, not an inferred theatrical release date. If daily API errors occurred before the first match, the report starts at the scan boundary so those dates remain visible as API_ERROR."
+            "note": "This is the earliest matching date found in the scanned BFilmy data, not an inferred theatrical release date. Daily API errors within the selected movie range remain marked as API_ERROR."
         },
         "venues": venues,
         "source": "BFilmy daily JSON feed only",
