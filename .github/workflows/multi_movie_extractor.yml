@@ -1,0 +1,70 @@
+name: BFilmy Multi-Movie Venue Extractor
+
+on:
+  workflow_dispatch:
+    inputs:
+      movies:
+        description: "One movie per line: Movie Name | Language | From YYYY-MM-DD | To YYYY-MM-DD (max 10)"
+        required: true
+        type: string
+      venues:
+        description: "Venue names, one per line (max 15; leave blank to use the six saved archive venues)"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bfilmy-multi-movie-venue-extractor
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Prepare movie and venue lists
+        env:
+          MOVIES_INPUT: ${{ inputs.movies }}
+          VENUES_INPUT: ${{ inputs.venues }}
+        run: |
+          mkdir -p output
+          printf '%s\\n' "$MOVIES_INPUT" > /tmp/movies.txt
+          if [ -n "$VENUES_INPUT" ]; then
+            printf '%s\\n' "$VENUES_INPUT" > /tmp/venues.txt
+          else
+            cat > /tmp/venues.txt <<'EOF'
+          Sri Sakthi Cinemas Multiplex Tirupur
+          Sri Sakthi Cinemas Erode
+          Sri Sakthi Cinemas Pollachi
+          Sri Sakthi Cinemas Dharapuram
+          Sri Sakthi Cinemas Kavundampalayam
+          Zeon Cinemas Gobichettipalayam
+          EOF
+          fi
+      - name: Collect all selected movies
+        run: python collector/multi_movie.py --movies-file /tmp/movies.txt --venues-file /tmp/venues.txt
+      - name: Upload combined reports and diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bfilmy-multi-movie-report-${{ github.run_number }}
+          path: output/
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Commit reports to repository
+        if: success()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output/
+          if ! git diff --cached --quiet; then
+            git commit -m "Add BFilmy multi-movie report run ${{ github.run_number }}"
+            git push
+          fi
