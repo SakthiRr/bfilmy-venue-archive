@@ -1,0 +1,84 @@
+{
+  "matched_records": 2135,
+  "session_id_present_records": 1484,
+  "missing_session_id_records": 651,
+  "reused_session_id_groups": [
+    {
+      "date": "2026-05-20",
+      "requested_venue": "Sri Sakthi Cinemas Erode",
+      "session_id": "33520",
+      "records": 2,
+      "times": [
+        "01:25 PM",
+        "01:30 PM"
+      ]
+    },
+    {
+      "date": "2026-05-28",
+      "requested_venue": "Sri Sakthi Cinemas Erode",
+      "session_id": "33955",
+      "records": 2,
+      "times": [
+        "03:35 PM",
+        "03:40 PM"
+      ]
+    },
+    {
+      "date": "2026-05-29",
+      "requested_venue": "Sri Sakthi Cinemas Erode",
+      "session_id": "34033",
+      "records": 2,
+      "times": [
+        "10:20 PM",
+        "10:30 PM"
+      ]
+    },
+    {
+      "date": "2026-06-02",
+      "requested_venue": "Zeon Cinemas Gobichettipalayam",
+      "session_id": "47251",
+      "records": 2,
+      "times": [
+        "10:40 AM",
+        "10:50 AM"
+      ]
+    },
+    {
+      "date": "2026-07-01",
+      "requested_venue": "Sri Sakthi Cinemas Erode",
+      "session_id": "35933",
+      "records": 2,
+      "times": [
+        "11:40 AM",
+        "11:45 AM"
+      ]
+    }
+  ],
+  "exact_duplicate_source_groups": [
+    {
+      "fingerprint": "c8bae5479f7fe254918a8f974d442c23308bfb424814c0f9b93d1292bf23f355",
+      "records": 2,
+      "date": "2026-06-17",
+      "requested_venue": "Sri Sakthi Cinemas Dharapuram",
+      "time": "06:15 PM",
+      "audi": "SCREEN 3"
+    },
+    {
+      "fingerprint": "88bfe16a9f89b2f4b3ca20f370abaca0dd635e7f8542b8b854d4f6ab206cf585",
+      "records": 2,
+      "date": "2026-06-17",
+      "requested_venue": "Sri Sakthi Cinemas Dharapuram",
+      "time": "11:00 AM",
+      "audi": "SCREEN 2"
+    },
+    {
+      "fingerprint": "843a9b4b9933f2db048bc49a6f1ead069a48933bea1c755a4d6761c9a0d1c315",
+      "records": 2,
+      "date": "2026-06-24",
+      "requested_venue": "Sri Sakthi Cinemas Pollachi",
+      "time": "10:30 PM",
+      "audi": "SCREEN 2"
+    }
+  ],
+  "note": "Diagnostics only. No source records are removed, merged, or excluded from totals."
+}
