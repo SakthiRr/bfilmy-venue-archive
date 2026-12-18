@@ -69,27 +69,32 @@ output/
 The collector uses Python's standard library; no browser or paid API key is required.
 
 
-## Multi-movie collection (new)
+## Multi-movie collection (automatic dates)
 
-Use **Actions → BFilmy Multi-Movie Venue Extractor → Run workflow** to collect several movies in one manual run. No movie page URLs or movie IDs are needed: the collector filters the BFilmy daily JSON feed directly by each supplied movie title and language.
+Use **Actions → BFilmy Multi-Movie Venue Extractor → Run workflow** to collect several movies in one manual run. Enter movie titles and languages only; no movie page URLs or date ranges are required.
 
-Enter one movie per line in this exact format:
+Enter one movie per line in this format:
 
 ```text
-Movie Name | Language | YYYY-MM-DD | YYYY-MM-DD
+Movie Name | Language
 ```
 
 Example:
 
 ```text
-King | Hindi | 2026-12-18 | 2026-12-24
-Jana Nayagan | Tamil | 2026-07-23 | 2026-12-18
-Ramayana | Hindi | 2026-11-05 | 2026-12-18
+King | Hindi
+Jana Nayagan | Tamil
+Ramayana | Hindi
+Ramayana | Tamil
 ```
 
 - Up to 10 movie/language entries per workflow run.
-- Each movie can have its own date range (maximum 371 days).
+- The workflow scans BFilmy daily JSON files for the previous 371 calendar days and detects the earliest date containing a matching title and language.
+- The report runs from that first matching BFilmy date through the current India date.
+- This is the earliest matching date in BFilmy's available daily records, not a guessed theatrical release date.
+- If an API error occurs before the first matching record, the report includes the scan boundary so those dates remain visible as `API_ERROR`.
+- Daily API responses are cached during date discovery and reused by each movie collector, avoiding repeated downloads for multiple titles.
 - Leave the venues input blank to use the six saved Sri Sakthi/Zeon venues, or enter up to 15 custom venue names, one per line.
-- Each movie is collected separately and gets its own dated report folder under `output/<movie>/<language>/`.
-- If one movie fails, the runner continues with the remaining movies, uploads all generated reports, and marks the workflow failed so the problem is visible.
+- Each movie/language gets its own dated report folder under `output/<movie>/<language>/`.
+- If one movie fails or has no matching records in the scan window, the runner continues with the remaining movies and marks the workflow failed so the issue is visible.
 - BFilmy's daily JSON feed remains the only data source. No page URL copying, external source substitution, or scheduled runs are used.
