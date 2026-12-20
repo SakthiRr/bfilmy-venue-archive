@@ -7,69 +7,69 @@
       "movie": "Jailer 2",
       "language": "Tamil",
       "from_date": "2026-01-01",
-      "to_date": "2026-12-17"
+      "to_date": "2026-12-19"
+    },
+    {
+      "movie": "Karuppu",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-19"
+    },
+    {
+      "movie": "Jana Nayagan",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-19"
+    },
+    {
+      "movie": "Mandaadi",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-19"
     },
     {
       "movie": "Youth",
       "language": "Tamil",
       "from_date": "2026-01-01",
-      "to_date": "2026-12-17"
+      "to_date": "2026-12-19"
+    },
+    {
+      "movie": "Ramayana",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-19"
+    },
+    {
+      "movie": "Scene",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-19"
+    },
+    {
+      "movie": "Meesaya Murukku 2",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-19"
     },
     {
       "movie": "Thaai Kizhavi",
       "language": "Tamil",
       "from_date": "2026-01-01",
-      "to_date": "2026-12-17"
+      "to_date": "2026-12-19"
     },
     {
-      "movie": "Blast",
+      "movie": "Gatta Kusthi 2",
       "language": "Tamil",
       "from_date": "2026-01-01",
-      "to_date": "2026-12-17"
-    },
-    {
-      "movie": "DC",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-17"
-    },
-    {
-      "movie": "Idhayam Murali",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-17"
-    },
-    {
-      "movie": "Parasakthi",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-17"
-    },
-    {
-      "movie": "Spider-Man: Brand New Day",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-17"
-    },
-    {
-      "movie": "Kara",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-17"
-    },
-    {
-      "movie": "Baththa",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-17"
+      "to_date": "2026-12-19"
     }
   ],
   "common_date_range": {
     "from": "2026-01-01",
-    "to": "2026-12-17"
+    "to": "2026-12-19"
   },
   "venues": [
-    "vasu theatre kumbakonam"
+    "babu cinemas kanchipuram"
   ],
   "source": "BFilmy daily JSON feed only"
 }
