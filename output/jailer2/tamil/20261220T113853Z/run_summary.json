@@ -1,0 +1,36 @@
+{
+  "movie": "jailer 2",
+  "language": "Tamil",
+  "page_url": "https://bfilmy.pages.dev/box-office/jailer-2-tamil-15-october-2026",
+  "api_root": "https://bfilmyapi2026.pages.dev/daily/data",
+  "venues": [
+    "sri shanmuga A/C moolakadai"
+  ],
+  "release_date": null,
+  "from_date": "2026-10-15",
+  "to_date": "2026-12-19",
+  "days_requested": 66,
+  "days_api_errors": 0,
+  "api_records_matched": 89,
+  "diagnostic_title_rows_all_languages": 156951,
+  "session_id_present_records": 89,
+  "missing_session_id_records": 0,
+  "reused_session_id_groups": 0,
+  "exact_duplicate_source_groups": 1,
+  "report_rows": 66,
+  "data_found": 21,
+  "no_data": 45,
+  "api_error_rows": 0,
+  "aggregation": {
+    "shows": "number of matching screening records",
+    "admits": "sum of sold tickets",
+    "gross": "sum of screening gross",
+    "occupancy": "sum sold / sum totalSeats * 100",
+    "note": "The source occupancy text was not used because captured records showed 0% despite non-zero sold seats."
+  },
+  "status_rules": {
+    "DATA_FOUND": "BFilmy returned matching screenings for the selected movie and language.",
+    "NO_DATA": "Successful BFilmy response contained no matching screenings; no shows recorded for that venue/date.",
+    "API_ERROR": "The daily API request failed; this is not a no-show result."
+  }
+}
