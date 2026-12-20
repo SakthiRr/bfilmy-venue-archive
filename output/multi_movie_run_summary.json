@@ -4,72 +4,72 @@
   "movies_failed": [],
   "movies": [
     {
-      "movie": "Jailer 2",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-19"
-    },
-    {
-      "movie": "Karuppu",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-19"
-    },
-    {
       "movie": "Jana Nayagan",
       "language": "Tamil",
       "from_date": "2026-01-01",
-      "to_date": "2026-12-19"
+      "to_date": "2026-12-17"
+    },
+    {
+      "movie": "Jailer 2",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-17"
     },
     {
       "movie": "Mandaadi",
       "language": "Tamil",
       "from_date": "2026-01-01",
-      "to_date": "2026-12-19"
+      "to_date": "2026-12-17"
+    },
+    {
+      "movie": "Karuppu",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-17"
     },
     {
       "movie": "Youth",
       "language": "Tamil",
       "from_date": "2026-01-01",
-      "to_date": "2026-12-19"
-    },
-    {
-      "movie": "Ramayana",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-19"
+      "to_date": "2026-12-17"
     },
     {
       "movie": "Scene",
       "language": "Tamil",
       "from_date": "2026-01-01",
-      "to_date": "2026-12-19"
-    },
-    {
-      "movie": "Meesaya Murukku 2",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-19"
+      "to_date": "2026-12-17"
     },
     {
       "movie": "Thaai Kizhavi",
       "language": "Tamil",
       "from_date": "2026-01-01",
-      "to_date": "2026-12-19"
+      "to_date": "2026-12-17"
     },
     {
-      "movie": "Gatta Kusthi 2",
+      "movie": "Gatta Kusthi",
       "language": "Tamil",
       "from_date": "2026-01-01",
-      "to_date": "2026-12-19"
+      "to_date": "2026-12-17"
+    },
+    {
+      "movie": "Thalaivar Thambi Thalaimaiyil",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-17"
+    },
+    {
+      "movie": "Vishwanath And Sons",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-17"
     }
   ],
   "common_date_range": {
     "from": "2026-01-01",
-    "to": "2026-12-19"
+    "to": "2026-12-17"
   },
   "venues": [
-    "babu cinemas kanchipuram"
+    "sri shanmuga A/C moolakadai"
   ],
   "source": "BFilmy daily JSON feed only"
 }

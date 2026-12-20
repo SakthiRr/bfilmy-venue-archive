@@ -1,0 +1,17 @@
+{
+  "matched_records": 89,
+  "session_id_present_records": 89,
+  "missing_session_id_records": 0,
+  "reused_session_id_groups": [],
+  "exact_duplicate_source_groups": [
+    {
+      "fingerprint": "f4ec1605c419f40abe44be3e3b9eb5bd689664df30ee60ffabc01bbb67b7c3cc",
+      "records": 2,
+      "date": "2026-10-18",
+      "requested_venue": "sri shanmuga A/C moolakadai",
+      "time": "03:30 PM",
+      "audi": "SRI SHANMUGA A/C RGB LASER 4K DOLBY ATMOS"
+    }
+  ],
+  "note": "Diagnostics only. No source records are removed, merged, or excluded from totals."
+}

@@ -1,0 +1,41 @@
+{
+  "matched_records": 16,
+  "session_id_present_records": 0,
+  "missing_session_id_records": 16,
+  "reused_session_id_groups": [],
+  "exact_duplicate_source_groups": [
+    {
+      "fingerprint": "5fc9f91e6ba1cbb633050f61c6e8bc5af1eb133fe8fa5f362839ae57265a7537",
+      "records": 5,
+      "date": "2026-01-19",
+      "requested_venue": "sri shanmuga A/C moolakadai",
+      "time": "06:45 PM",
+      "audi": "Sri Shanmuga  A/C RGB Laser 4K Dolby Atmos "
+    },
+    {
+      "fingerprint": "6253d208e106baa31d4ff1773d340cf9666f5e65ff4639d080c90ba47d0c4a55",
+      "records": 3,
+      "date": "2026-01-19",
+      "requested_venue": "sri shanmuga A/C moolakadai",
+      "time": "11:45 AM",
+      "audi": "Sri Shanmuga  A/C RGB Laser 4K Dolby Atmos "
+    },
+    {
+      "fingerprint": "810e40bb5228eacf7b9bccd328b5ccbe1c9c5be4e4e233162b458d670b053826",
+      "records": 3,
+      "date": "2026-01-21",
+      "requested_venue": "sri shanmuga A/C moolakadai",
+      "time": "06:45 PM",
+      "audi": "Sri Shanmuga  A/C RGB Laser 4K Dolby Atmos "
+    },
+    {
+      "fingerprint": "125df7ef89ea3627f212e0fd21ae4e45e4267a199be0818629185300a426ef00",
+      "records": 2,
+      "date": "2026-01-22",
+      "requested_venue": "sri shanmuga A/C moolakadai",
+      "time": "06:45 PM",
+      "audi": "Sri Shanmuga  A/C RGB Laser 4K Dolby Atmos "
+    }
+  ],
+  "note": "Diagnostics only. No source records are removed, merged, or excluded from totals."
+}
