@@ -1,0 +1,36 @@
+{
+  "movie": "Jana Nayagan",
+  "language": "Tamil",
+  "page_url": "https://bfilmy.pages.dev/",
+  "api_root": "https://bfilmyapi2026.pages.dev/daily/data",
+  "venues": [
+    "kavitha theatre surandai"
+  ],
+  "release_date": null,
+  "from_date": "2026-01-01",
+  "to_date": "2026-12-17",
+  "days_requested": 351,
+  "days_api_errors": 0,
+  "api_records_matched": 81,
+  "diagnostic_title_rows_all_languages": 79281,
+  "session_id_present_records": 0,
+  "missing_session_id_records": 81,
+  "reused_session_id_groups": 0,
+  "exact_duplicate_source_groups": 10,
+  "report_rows": 351,
+  "data_found": 21,
+  "no_data": 330,
+  "api_error_rows": 0,
+  "aggregation": {
+    "shows": "number of matching screening records",
+    "admits": "sum of sold tickets",
+    "gross": "sum of screening gross",
+    "occupancy": "sum sold / sum totalSeats * 100",
+    "note": "The source occupancy text was not used because captured records showed 0% despite non-zero sold seats."
+  },
+  "status_rules": {
+    "DATA_FOUND": "BFilmy returned matching screenings for the selected movie and language.",
+    "NO_DATA": "Successful BFilmy response contained no matching screenings; no shows recorded for that venue/date.",
+    "API_ERROR": "The daily API request failed; this is not a no-show result."
+  }
+}

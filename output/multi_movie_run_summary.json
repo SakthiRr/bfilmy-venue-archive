@@ -16,19 +16,13 @@
       "to_date": "2026-12-17"
     },
     {
-      "movie": "Mandaadi",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-17"
-    },
-    {
       "movie": "Karuppu",
       "language": "Tamil",
       "from_date": "2026-01-01",
       "to_date": "2026-12-17"
     },
     {
-      "movie": "Youth",
+      "movie": "Mandaadi",
       "language": "Tamil",
       "from_date": "2026-01-01",
       "to_date": "2026-12-17"
@@ -40,25 +34,31 @@
       "to_date": "2026-12-17"
     },
     {
+      "movie": "Gatta Kusthi 2",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-17"
+    },
+    {
       "movie": "Thaai Kizhavi",
       "language": "Tamil",
       "from_date": "2026-01-01",
       "to_date": "2026-12-17"
     },
     {
-      "movie": "Gatta Kusthi",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-17"
-    },
-    {
-      "movie": "Thalaivar Thambi Thalaimaiyil",
+      "movie": "Youth",
       "language": "Tamil",
       "from_date": "2026-01-01",
       "to_date": "2026-12-17"
     },
     {
       "movie": "Vishwanath And Sons",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-17"
+    },
+    {
+      "movie": "Blast",
       "language": "Tamil",
       "from_date": "2026-01-01",
       "to_date": "2026-12-17"
@@ -69,7 +69,7 @@
     "to": "2026-12-17"
   },
   "venues": [
-    "sri shanmuga A/C moolakadai"
+    "kavitha theatre surandai"
   ],
   "source": "BFilmy daily JSON feed only"
 }

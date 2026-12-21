@@ -1,0 +1,33 @@
+{
+  "matched_records": 83,
+  "session_id_present_records": 83,
+  "missing_session_id_records": 0,
+  "reused_session_id_groups": [],
+  "exact_duplicate_source_groups": [
+    {
+      "fingerprint": "3c221baf6e98a325e94f09be3d2e6e01b750f8f3f6bf8a77b18e5fb41fa0f026",
+      "records": 2,
+      "date": "2026-10-24",
+      "requested_venue": "kavitha theatre surandai",
+      "time": "02:30 PM",
+      "audi": "KAVITHA"
+    },
+    {
+      "fingerprint": "4c0739910f69a16bb77691d6ab7a25cc62565be38391309272a2f441b31f9502",
+      "records": 2,
+      "date": "2026-10-24",
+      "requested_venue": "kavitha theatre surandai",
+      "time": "06:30 PM",
+      "audi": "KAVITHA"
+    },
+    {
+      "fingerprint": "e036c0c132624ccd6bcef3322204a026517fb93c647edf777b172571b1ca2086",
+      "records": 2,
+      "date": "2026-10-24",
+      "requested_venue": "kavitha theatre surandai",
+      "time": "11:00 AM",
+      "audi": "KAVITHA"
+    }
+  ],
+  "note": "Diagnostics only. No source records are removed, merged, or excluded from totals."
+}

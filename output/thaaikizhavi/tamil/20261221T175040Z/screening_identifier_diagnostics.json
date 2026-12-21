@@ -1,0 +1,17 @@
+{
+  "matched_records": 81,
+  "session_id_present_records": 0,
+  "missing_session_id_records": 81,
+  "reused_session_id_groups": [],
+  "exact_duplicate_source_groups": [
+    {
+      "fingerprint": "e72dc1a67d0a68a508384a23edf53e55acf7e0ee137b4da1b97113091fc04c8a",
+      "records": 2,
+      "date": "2026-03-03",
+      "requested_venue": "kavitha theatre surandai",
+      "time": "06:30 PM",
+      "audi": "KAVITHA"
+    }
+  ],
+  "note": "Diagnostics only. No source records are removed, merged, or excluded from totals."
+}

@@ -1,0 +1,25 @@
+{
+  "matched_records": 39,
+  "session_id_present_records": 23,
+  "missing_session_id_records": 16,
+  "reused_session_id_groups": [],
+  "exact_duplicate_source_groups": [
+    {
+      "fingerprint": "51e9c278ce4b77db00b1bd21c8bbd10c97b70c5ee03d89e55eef1c0c7b404ae9",
+      "records": 2,
+      "date": "2026-08-14",
+      "requested_venue": "kavitha theatre surandai",
+      "time": "06:30 PM",
+      "audi": "KAVITHA"
+    },
+    {
+      "fingerprint": "a229f2de3b5be958d960e5d347049ffe08e649abd04ad4c6acc371264ed0c715",
+      "records": 2,
+      "date": "2026-08-21",
+      "requested_venue": "kavitha theatre surandai",
+      "time": "02:30 PM",
+      "audi": "KAVITHA"
+    }
+  ],
+  "note": "Diagnostics only. No source records are removed, merged, or excluded from totals."
+}

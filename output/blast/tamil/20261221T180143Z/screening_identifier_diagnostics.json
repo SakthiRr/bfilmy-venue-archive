@@ -1,0 +1,97 @@
+{
+  "matched_records": 47,
+  "session_id_present_records": 0,
+  "missing_session_id_records": 47,
+  "reused_session_id_groups": [],
+  "exact_duplicate_source_groups": [
+    {
+      "fingerprint": "f7c0f72d7107dcbbf06eabfc92e9714f7a41acd5bd65522b87225ee4fc51e370",
+      "records": 4,
+      "date": "2026-05-30",
+      "requested_venue": "kavitha theatre surandai",
+      "time": "02:30 PM",
+      "audi": "KAVITHA"
+    },
+    {
+      "fingerprint": "acbbc2be81b16b4ce69b7b12eb457289c96c1910d981b78ae1445f36799ae002",
+      "records": 3,
+      "date": "2026-05-31",
+      "requested_venue": "kavitha theatre surandai",
+      "time": "02:30 PM",
+      "audi": "KAVITHA"
+    },
+    {
+      "fingerprint": "85c406ffd489f421f7f2d9da6ce84507d6d0d361e0ea0179b4433345875a4a44",
+      "records": 3,
+      "date": "2026-05-31",
+      "requested_venue": "kavitha theatre surandai",
+      "time": "10:30 PM",
+      "audi": "KAVITHA"
+    },
+    {
+      "fingerprint": "51b9387b85f4fa3cc595cdc7ef684055b99b925de6b0e848a7494fc4584199fd",
+      "records": 3,
+      "date": "2026-06-01",
+      "requested_venue": "kavitha theatre surandai",
+      "time": "10:30 PM",
+      "audi": "KAVITHA"
+    },
+    {
+      "fingerprint": "4005d0a8e0cfcf52ab32bec6cfef78c3f7a0b0188ace645fd040d1c5e7472006",
+      "records": 2,
+      "date": "2026-06-02",
+      "requested_venue": "kavitha theatre surandai",
+      "time": "02:30 PM",
+      "audi": "KAVITHA"
+    },
+    {
+      "fingerprint": "b95cb26ace205980db5ea407348812201aa59c07f8dfec5f8165db59d527fe1c",
+      "records": 2,
+      "date": "2026-06-06",
+      "requested_venue": "kavitha theatre surandai",
+      "time": "10:30 PM",
+      "audi": "KAVITHA"
+    },
+    {
+      "fingerprint": "d1a7a73aceba7e615dde5f2f54b7b72c78f2e25bc2471d1db0adaeece8bf8da2",
+      "records": 2,
+      "date": "2026-06-10",
+      "requested_venue": "kavitha theatre surandai",
+      "time": "10:30 PM",
+      "audi": "KAVITHA"
+    },
+    {
+      "fingerprint": "12c4994c995ca689ac755669faf686f96e10932c319443722af5c94e44dc96ac",
+      "records": 2,
+      "date": "2026-06-14",
+      "requested_venue": "kavitha theatre surandai",
+      "time": "06:30 PM",
+      "audi": "KAVITHA"
+    },
+    {
+      "fingerprint": "327fa5e2915c45c00614e4d6f5479e9c05236b8a3b58b063f5daf22e8404715d",
+      "records": 2,
+      "date": "2026-06-14",
+      "requested_venue": "kavitha theatre surandai",
+      "time": "10:30 PM",
+      "audi": "KAVITHA"
+    },
+    {
+      "fingerprint": "871c5ea7e0ba8c157841863f99f953f38a654b203840aaeea2ebebd93bba10d9",
+      "records": 2,
+      "date": "2026-06-15",
+      "requested_venue": "kavitha theatre surandai",
+      "time": "02:30 PM",
+      "audi": "KAVITHA"
+    },
+    {
+      "fingerprint": "d2ee39c21015e92bbe72cdef73d3ec3719bd155099b50db4c9100f29902917e0",
+      "records": 2,
+      "date": "2026-06-17",
+      "requested_venue": "kavitha theatre surandai",
+      "time": "10:30 PM",
+      "audi": "KAVITHA"
+    }
+  ],
+  "note": "Diagnostics only. No source records are removed, merged, or excluded from totals."
+}
