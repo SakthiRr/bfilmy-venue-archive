@@ -7,69 +7,69 @@
       "movie": "Jana Nayagan",
       "language": "Tamil",
       "from_date": "2026-01-01",
-      "to_date": "2026-12-17"
+      "to_date": "2026-12-25"
     },
     {
       "movie": "Jailer 2",
       "language": "Tamil",
       "from_date": "2026-01-01",
-      "to_date": "2026-12-17"
-    },
-    {
-      "movie": "Karuppu",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-17"
-    },
-    {
-      "movie": "Mandaadi",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-17"
+      "to_date": "2026-12-25"
     },
     {
       "movie": "Scene",
       "language": "Tamil",
       "from_date": "2026-01-01",
-      "to_date": "2026-12-17"
+      "to_date": "2026-12-25"
     },
     {
-      "movie": "Gatta Kusthi 2",
+      "movie": "Karuppu",
       "language": "Tamil",
       "from_date": "2026-01-01",
-      "to_date": "2026-12-17"
+      "to_date": "2026-12-25"
     },
     {
       "movie": "Thaai Kizhavi",
       "language": "Tamil",
       "from_date": "2026-01-01",
-      "to_date": "2026-12-17"
+      "to_date": "2026-12-25"
     },
     {
-      "movie": "Youth",
+      "movie": "Thalaivar Thambi Thalaimaiyil",
       "language": "Tamil",
       "from_date": "2026-01-01",
-      "to_date": "2026-12-17"
+      "to_date": "2026-12-25"
+    },
+    {
+      "movie": "Mandaadi",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-25"
     },
     {
       "movie": "Vishwanath And Sons",
       "language": "Tamil",
       "from_date": "2026-01-01",
-      "to_date": "2026-12-17"
+      "to_date": "2026-12-25"
     },
     {
-      "movie": "Blast",
+      "movie": "Oru Naal Oru Kanavu",
       "language": "Tamil",
       "from_date": "2026-01-01",
-      "to_date": "2026-12-17"
+      "to_date": "2026-12-25"
+    },
+    {
+      "movie": "Idhayam Murali",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-25"
     }
   ],
   "common_date_range": {
     "from": "2026-01-01",
-    "to": "2026-12-17"
+    "to": "2026-12-25"
   },
   "venues": [
-    "kavitha theatre surandai"
+    "solamalai cinemas madurai"
   ],
   "source": "BFilmy daily JSON feed only"
 }

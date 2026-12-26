@@ -1,0 +1,19 @@
+{
+  "matched_records": 155,
+  "session_id_present_records": 155,
+  "missing_session_id_records": 0,
+  "reused_session_id_groups": [
+    {
+      "date": "2026-04-05",
+      "requested_venue": "solamalai cinemas madurai",
+      "session_id": "9251",
+      "records": 2,
+      "times": [
+        "06:30 PM",
+        "06:40 PM"
+      ]
+    }
+  ],
+  "exact_duplicate_source_groups": [],
+  "note": "Diagnostics only. No source records are removed, merged, or excluded from totals."
+}
