@@ -1,0 +1,8 @@
+{
+  "matched_records": 85,
+  "session_id_present_records": 85,
+  "missing_session_id_records": 0,
+  "reused_session_id_groups": [],
+  "exact_duplicate_source_groups": [],
+  "note": "Diagnostics only. No source records are removed, merged, or excluded from totals."
+}

@@ -4,72 +4,72 @@
   "movies_failed": [],
   "movies": [
     {
-      "movie": "Jana Nayagan",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-25"
-    },
-    {
-      "movie": "Jailer 2",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-25"
-    },
-    {
-      "movie": "Scene",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-25"
-    },
-    {
       "movie": "Karuppu",
       "language": "Tamil",
       "from_date": "2026-01-01",
-      "to_date": "2026-12-25"
-    },
-    {
-      "movie": "Thaai Kizhavi",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-25"
-    },
-    {
-      "movie": "Thalaivar Thambi Thalaimaiyil",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-25"
+      "to_date": "2026-12-26"
     },
     {
       "movie": "Mandaadi",
       "language": "Tamil",
       "from_date": "2026-01-01",
-      "to_date": "2026-12-25"
+      "to_date": "2026-12-26"
+    },
+    {
+      "movie": "Jailer 2",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-26"
+    },
+    {
+      "movie": "Jana Nayagan",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-26"
+    },
+    {
+      "movie": "Thaai Kizhavi",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-26"
+    },
+    {
+      "movie": "Avengers: Doomsday",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-26"
+    },
+    {
+      "movie": "Scene",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-26"
     },
     {
       "movie": "Vishwanath And Sons",
       "language": "Tamil",
       "from_date": "2026-01-01",
-      "to_date": "2026-12-25"
+      "to_date": "2026-12-26"
     },
     {
-      "movie": "Oru Naal Oru Kanavu",
+      "movie": "Youth",
       "language": "Tamil",
       "from_date": "2026-01-01",
-      "to_date": "2026-12-25"
+      "to_date": "2026-12-26"
     },
     {
-      "movie": "Idhayam Murali",
+      "movie": "Ramayana",
       "language": "Tamil",
       "from_date": "2026-01-01",
-      "to_date": "2026-12-25"
+      "to_date": "2026-12-26"
     }
   ],
   "common_date_range": {
     "from": "2026-01-01",
-    "to": "2026-12-25"
+    "to": "2026-12-26"
   },
   "venues": [
-    "solamalai cinemas madurai"
+    "Jagan Theatre Ramanathapuram"
   ],
   "source": "BFilmy daily JSON feed only"
 }
