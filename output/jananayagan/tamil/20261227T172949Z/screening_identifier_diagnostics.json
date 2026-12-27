@@ -1,0 +1,71 @@
+{
+  "matched_records": 88,
+  "session_id_present_records": 88,
+  "missing_session_id_records": 0,
+  "reused_session_id_groups": [
+    {
+      "date": "2026-07-24",
+      "requested_venue": "MPS 3D Cinemas Tirupur",
+      "session_id": "9209",
+      "records": 2,
+      "times": [
+        "07:30 PM",
+        "07:35 PM"
+      ]
+    },
+    {
+      "date": "2026-07-24",
+      "requested_venue": "MPS 3D Cinemas Tirupur",
+      "session_id": "9210",
+      "records": 2,
+      "times": [
+        "11:00 PM",
+        "11:10 PM"
+      ]
+    },
+    {
+      "date": "2026-07-25",
+      "requested_venue": "MPS 3D Cinemas Tirupur",
+      "session_id": "9221",
+      "records": 3,
+      "times": [
+        "07:30 PM",
+        "07:40 PM",
+        "07:45 PM"
+      ]
+    },
+    {
+      "date": "2026-07-25",
+      "requested_venue": "MPS 3D Cinemas Tirupur",
+      "session_id": "9222",
+      "records": 2,
+      "times": [
+        "11:00 PM",
+        "11:10 PM"
+      ]
+    },
+    {
+      "date": "2026-07-26",
+      "requested_venue": "MPS 3D Cinemas Tirupur",
+      "session_id": "9216",
+      "records": 3,
+      "times": [
+        "10:45 PM",
+        "10:50 PM",
+        "10:55 PM"
+      ]
+    },
+    {
+      "date": "2026-08-03",
+      "requested_venue": "MPS 3D Cinemas Tirupur",
+      "session_id": "9254",
+      "records": 2,
+      "times": [
+        "10:05 PM",
+        "10:10 PM"
+      ]
+    }
+  ],
+  "exact_duplicate_source_groups": [],
+  "note": "Diagnostics only. No source records are removed, merged, or excluded from totals."
+}

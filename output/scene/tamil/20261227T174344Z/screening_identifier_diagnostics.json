@@ -1,0 +1,19 @@
+{
+  "matched_records": 34,
+  "session_id_present_records": 34,
+  "missing_session_id_records": 0,
+  "reused_session_id_groups": [
+    {
+      "date": "2026-11-09",
+      "requested_venue": "MPS 3D Cinemas Tirupur",
+      "session_id": "9635",
+      "records": 2,
+      "times": [
+        "11:00 PM",
+        "11:20 PM"
+      ]
+    }
+  ],
+  "exact_duplicate_source_groups": [],
+  "note": "Diagnostics only. No source records are removed, merged, or excluded from totals."
+}

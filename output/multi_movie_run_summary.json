@@ -4,13 +4,7 @@
   "movies_failed": [],
   "movies": [
     {
-      "movie": "Karuppu",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-26"
-    },
-    {
-      "movie": "Mandaadi",
+      "movie": "Jana Nayagan",
       "language": "Tamil",
       "from_date": "2026-01-01",
       "to_date": "2026-12-26"
@@ -22,19 +16,7 @@
       "to_date": "2026-12-26"
     },
     {
-      "movie": "Jana Nayagan",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-26"
-    },
-    {
-      "movie": "Thaai Kizhavi",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-26"
-    },
-    {
-      "movie": "Avengers: Doomsday",
+      "movie": "Karuppu",
       "language": "Tamil",
       "from_date": "2026-01-01",
       "to_date": "2026-12-26"
@@ -46,19 +28,37 @@
       "to_date": "2026-12-26"
     },
     {
-      "movie": "Vishwanath And Sons",
+      "movie": "Meesaya Murukku 2",
       "language": "Tamil",
       "from_date": "2026-01-01",
       "to_date": "2026-12-26"
     },
     {
-      "movie": "Youth",
+      "movie": "Thalaivar Thambi Thalaimaiyil",
       "language": "Tamil",
       "from_date": "2026-01-01",
       "to_date": "2026-12-26"
     },
     {
-      "movie": "Ramayana",
+      "movie": "Vishwanath & Sons",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-26"
+    },
+    {
+      "movie": "Oru Naal Oru Kanavu",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-26"
+    },
+    {
+      "movie": "Mankatha",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-26"
+    },
+    {
+      "movie": "Gatta Kusthi 2",
       "language": "Tamil",
       "from_date": "2026-01-01",
       "to_date": "2026-12-26"
@@ -69,7 +69,7 @@
     "to": "2026-12-26"
   },
   "venues": [
-    "Jagan Theatre Ramanathapuram"
+    "MPS 3D Cinemas Tirupur"
   ],
   "source": "BFilmy daily JSON feed only"
 }
