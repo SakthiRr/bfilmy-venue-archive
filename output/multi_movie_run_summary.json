@@ -7,21 +7,21 @@
       "movie": "Scene",
       "language": "Tamil",
       "from_date": "2026-08-01",
-      "to_date": "2026-12-29"
+      "to_date": "2026-12-28"
     },
     {
       "movie": "Vishwanath and sons",
       "language": "Tamil",
       "from_date": "2026-08-01",
-      "to_date": "2026-12-29"
+      "to_date": "2026-12-28"
     }
   ],
   "common_date_range": {
     "from": "2026-08-01",
-    "to": "2026-12-29"
+    "to": "2026-12-28"
   },
   "venues": [
-    "Karpagam Theatres Coimbatore"
+    "Karpagam Sri Karunambika Cinemas A/C 4K Dolby Atmos, Avinashi, Tirupur"
   ],
   "source": "BFilmy daily JSON feed only"
 }
