@@ -1,0 +1,19 @@
+{
+  "matched_records": 68,
+  "session_id_present_records": 68,
+  "missing_session_id_records": 0,
+  "reused_session_id_groups": [
+    {
+      "date": "2026-09-25",
+      "requested_venue": "Ritzy Sha Cinemas, Madurai",
+      "session_id": "3413",
+      "records": 2,
+      "times": [
+        "01:45 PM",
+        "12:45 PM"
+      ]
+    }
+  ],
+  "exact_duplicate_source_groups": [],
+  "note": "Diagnostics only. No source records are removed, merged, or excluded from totals."
+}
