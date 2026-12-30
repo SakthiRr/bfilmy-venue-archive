@@ -1,0 +1,97 @@
+{
+  "matched_records": 112,
+  "session_id_present_records": 0,
+  "missing_session_id_records": 112,
+  "reused_session_id_groups": [],
+  "exact_duplicate_source_groups": [
+    {
+      "fingerprint": "b683c4aee9bc382d8fec5edc8e1dab0640bf472c3f337b7d0455b73860903fb7",
+      "records": 2,
+      "date": "2026-05-16",
+      "requested_venue": "EGA Cinemas Kilpauk Chennai",
+      "time": "07:00 PM",
+      "audi": "EGA COUPLE SOFA | RGB LASER | DOLBY AUDIO"
+    },
+    {
+      "fingerprint": "9727ce7cbd5aeeff7a49379c3d318dcc3adbd759b48ff55a0c5b7900cbd69906",
+      "records": 2,
+      "date": "2026-05-16",
+      "requested_venue": "EGA Cinemas Kilpauk Chennai",
+      "time": "07:10 PM",
+      "audi": "ANUEGA COUPLE SOFA | DOLBY AUDIO"
+    },
+    {
+      "fingerprint": "9cca6047915f922db07d3057dc900e8875c3f11685745f1354899b55a1f7dba7",
+      "records": 2,
+      "date": "2026-05-25",
+      "requested_venue": "EGA Cinemas Kilpauk Chennai",
+      "time": "11:25 AM",
+      "audi": "EGA COUPLE SOFA | RGB LASER | DOLBY AUDIO"
+    },
+    {
+      "fingerprint": "3e3e38478f173e8ca95a4f5400bb0d6ca04f8da5e9e93a6fca3dfa6c057870a8",
+      "records": 2,
+      "date": "2026-05-27",
+      "requested_venue": "EGA Cinemas Kilpauk Chennai",
+      "time": "10:45 PM",
+      "audi": "EGA COUPLE SOFA | RGB LASER | DOLBY AUDIO"
+    },
+    {
+      "fingerprint": "2ec1c3d57a24faaf3d18f1fc4ef4dfea9ba1407dd1d176e871ca161809d174c2",
+      "records": 2,
+      "date": "2026-05-27",
+      "requested_venue": "EGA Cinemas Kilpauk Chennai",
+      "time": "11:25 AM",
+      "audi": "EGA COUPLE SOFA | RGB LASER | DOLBY AUDIO"
+    },
+    {
+      "fingerprint": "c245ca8819ffd9296bc4e77c3063482e7d248259511b3466af6e78879b08ca24",
+      "records": 3,
+      "date": "2026-05-28",
+      "requested_venue": "EGA Cinemas Kilpauk Chennai",
+      "time": "07:00 PM",
+      "audi": "EGA COUPLE SOFA | RGB LASER | DOLBY AUDIO"
+    },
+    {
+      "fingerprint": "6b023a8eb6c0d7174e099a421bfc5f49f0c5dad9d0747c971bb914c08fb502fd",
+      "records": 2,
+      "date": "2026-05-29",
+      "requested_venue": "EGA Cinemas Kilpauk Chennai",
+      "time": "03:15 PM",
+      "audi": "EGA COUPLE SOFA | RGB LASER | DOLBY AUDIO"
+    },
+    {
+      "fingerprint": "561911948b80550d6fa55ea0312b2e6d729d4236962f2da59319c27d14f8e850",
+      "records": 2,
+      "date": "2026-05-30",
+      "requested_venue": "EGA Cinemas Kilpauk Chennai",
+      "time": "11:25 AM",
+      "audi": "EGA COUPLE SOFA | RGB LASER | DOLBY AUDIO"
+    },
+    {
+      "fingerprint": "5efe127bd64d2ed142366ed27b6d320753f7a7acdc20e6822365ed4d5e12aa5e",
+      "records": 2,
+      "date": "2026-06-01",
+      "requested_venue": "EGA Cinemas Kilpauk Chennai",
+      "time": "10:45 PM",
+      "audi": "EGA COUPLE SOFA | RGB LASER | DOLBY AUDIO"
+    },
+    {
+      "fingerprint": "565c04ef92668a3ad610f60da71848fa45a5aa77a04ee6dbe37eef6cc799862d",
+      "records": 2,
+      "date": "2026-06-02",
+      "requested_venue": "EGA Cinemas Kilpauk Chennai",
+      "time": "07:00 PM",
+      "audi": "EGA COUPLE SOFA | RGB LASER | DOLBY AUDIO"
+    },
+    {
+      "fingerprint": "8e90fde86a8f2c4919230b3f5077c1cc014d23b7f89b2e171e0c5a30f758658b",
+      "records": 3,
+      "date": "2026-06-08",
+      "requested_venue": "EGA Cinemas Kilpauk Chennai",
+      "time": "03:15 PM",
+      "audi": "ANUEGA COUPLE SOFA | DOLBY AUDIO"
+    }
+  ],
+  "note": "Diagnostics only. No source records are removed, merged, or excluded from totals."
+}

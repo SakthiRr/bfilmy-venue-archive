@@ -1,0 +1,17 @@
+{
+  "matched_records": 87,
+  "session_id_present_records": 87,
+  "missing_session_id_records": 0,
+  "reused_session_id_groups": [],
+  "exact_duplicate_source_groups": [
+    {
+      "fingerprint": "337c7dc937107dcebb6644246cee7e5b1cbc342a5bac9d9ba77e809cc0609046",
+      "records": 2,
+      "date": "2026-10-06",
+      "requested_venue": "EGA Cinemas Kilpauk Chennai",
+      "time": "11:15 AM",
+      "audi": "ANUEGA COUPLE SOFA | DOLBY AUDIO"
+    }
+  ],
+  "note": "Diagnostics only. No source records are removed, merged, or excluded from totals."
+}

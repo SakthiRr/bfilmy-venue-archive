@@ -1,27 +1,81 @@
 {
-  "movies_requested": 2,
-  "movies_succeeded": 2,
+  "movies_requested": 11,
+  "movies_succeeded": 11,
   "movies_failed": [],
   "movies": [
+    {
+      "movie": "Jailer 2",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-29"
+    },
+    {
+      "movie": "Karuppu",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-29"
+    },
+    {
+      "movie": "Jana Nayagan",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-29"
+    },
+    {
+      "movie": "Avengers: Doomsday",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-29"
+    },
+    {
+      "movie": "Avengers: Doomsday",
+      "language": "English",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-29"
+    },
     {
       "movie": "Scene",
       "language": "Tamil",
       "from_date": "2026-01-01",
-      "to_date": "2026-12-17"
+      "to_date": "2026-12-29"
     },
     {
-      "movie": "Vishwanath and sons",
+      "movie": "Mandaadi",
       "language": "Tamil",
       "from_date": "2026-01-01",
-      "to_date": "2026-12-17"
+      "to_date": "2026-12-29"
+    },
+    {
+      "movie": "Parasakthi",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-29"
+    },
+    {
+      "movie": "O.M: Operation Mole",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-29"
+    },
+    {
+      "movie": "Meesaya Murukku 2",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-29"
+    },
+    {
+      "movie": "Vishwanath & Sons",
+      "language": "Tamil",
+      "from_date": "2026-01-01",
+      "to_date": "2026-12-29"
     }
   ],
   "common_date_range": {
     "from": "2026-01-01",
-    "to": "2026-12-17"
+    "to": "2026-12-29"
   },
   "venues": [
-    "Karpagam Sri Karunambika Cinemas A/C 4K Dolby Atmos, Avinashi, Tiruppur"
+    "EGA Cinemas Kilpauk Chennai"
   ],
   "source": "BFilmy daily JSON feed only"
 }

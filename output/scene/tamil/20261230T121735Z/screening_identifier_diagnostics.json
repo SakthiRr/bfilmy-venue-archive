@@ -1,0 +1,33 @@
+{
+  "matched_records": 76,
+  "session_id_present_records": 76,
+  "missing_session_id_records": 0,
+  "reused_session_id_groups": [],
+  "exact_duplicate_source_groups": [
+    {
+      "fingerprint": "4a0a87d67f9a124ff8f729c4123d755f6d750ef29d10d09e2c813c6cc0548589",
+      "records": 2,
+      "date": "2026-11-10",
+      "requested_venue": "EGA Cinemas Kilpauk Chennai",
+      "time": "10:45 PM",
+      "audi": "EGA RGB LASER | COUPLE SOFA | DOLBY AUDIO"
+    },
+    {
+      "fingerprint": "fa2b81c56f0b71ef5a42c343183b5d46b650ec9f386dee88f12abad287c906c4",
+      "records": 2,
+      "date": "2026-11-30",
+      "requested_venue": "EGA Cinemas Kilpauk Chennai",
+      "time": "03:00 PM",
+      "audi": "ANUEGA DOLBY AUDIO | COUPLE SOFA"
+    },
+    {
+      "fingerprint": "cb4da306d877605faa67da241244e476abd6e3c923b05db7c28429b51bc253c4",
+      "records": 2,
+      "date": "2026-12-01",
+      "requested_venue": "EGA Cinemas Kilpauk Chennai",
+      "time": "06:50 PM",
+      "audi": "ANUEGA DOLBY AUDIO | COUPLE SOFA"
+    }
+  ],
+  "note": "Diagnostics only. No source records are removed, merged, or excluded from totals."
+}
