@@ -29,7 +29,7 @@ def main() -> int:
     ap.add_argument("--venues-file", required=True, help="One venue per line")
     ap.add_argument("--from-date", required=True, help="Common start date YYYY-MM-DD")
     ap.add_argument("--to-date", required=True, help="Common end date YYYY-MM-DD")
-    ap.add_argument("--max-movies", type=int, default=10)
+    ap.add_argument("--max-movies", type=int, default=15)
     args = ap.parse_args()
 
     try:
@@ -75,14 +75,14 @@ def main() -> int:
 
     failed = []
     succeeded = []
-    venue_arg = r"\n".join(venues)
+    venue_arg = r"\\n".join(venues)
 
     for index, job in enumerate(jobs, 1):
         movie, language = job["movie"], job["language"]
         print(
-            f"\n{'=' * 72}\n"
+            f"\\n{'=' * 72}\\n"
             f"MOVIE {index}/{len(jobs)}: {movie} | {language} | "
-            f"{start_date.isoformat()} to {end_date.isoformat()}\n"
+            f"{start_date.isoformat()} to {end_date.isoformat()}\\n"
             f"{'=' * 72}",
             flush=True,
         )
@@ -130,7 +130,7 @@ def main() -> int:
     Path("output/multi_movie_run_summary.json").write_text(
         json.dumps(summary, indent=2), encoding="utf-8"
     )
-    print("\nMULTI_MOVIE_SUMMARY=" + json.dumps(summary, ensure_ascii=False), flush=True)
+    print("\\nMULTI_MOVIE_SUMMARY=" + json.dumps(summary, ensure_ascii=False), flush=True)
     return 1 if failed else 0
 
 
