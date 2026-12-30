@@ -1,39 +1,27 @@
 {
-  "movies_requested": 4,
-  "movies_succeeded": 4,
+  "movies_requested": 2,
+  "movies_succeeded": 2,
   "movies_failed": [],
   "movies": [
     {
-      "movie": "Jana Nayagan",
+      "movie": "Scene",
       "language": "Tamil",
-      "from_date": "2026-05-01",
+      "from_date": "2026-08-01",
       "to_date": "2026-12-29"
     },
     {
-      "movie": "Jailer 2",
+      "movie": "Vishwanath And Sons",
       "language": "Tamil",
-      "from_date": "2026-05-01",
-      "to_date": "2026-12-29"
-    },
-    {
-      "movie": "Karuppu",
-      "language": "Tamil",
-      "from_date": "2026-05-01",
-      "to_date": "2026-12-29"
-    },
-    {
-      "movie": "Ramayana",
-      "language": "Tamil",
-      "from_date": "2026-05-01",
+      "from_date": "2026-08-01",
       "to_date": "2026-12-29"
     }
   ],
   "common_date_range": {
-    "from": "2026-05-01",
+    "from": "2026-08-01",
     "to": "2026-12-29"
   },
   "venues": [
-    "umaa rajendra Dindigul"
+    "KG cinemas coimbatore"
   ],
   "source": "BFilmy daily JSON feed only"
 }
