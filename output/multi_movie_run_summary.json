@@ -1,75 +1,39 @@
 {
-  "movies_requested": 10,
-  "movies_succeeded": 10,
+  "movies_requested": 4,
+  "movies_succeeded": 4,
   "movies_failed": [],
   "movies": [
     {
       "movie": "Jana Nayagan",
       "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-26"
+      "from_date": "2026-05-01",
+      "to_date": "2026-12-29"
     },
     {
       "movie": "Jailer 2",
       "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-26"
+      "from_date": "2026-05-01",
+      "to_date": "2026-12-29"
     },
     {
       "movie": "Karuppu",
       "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-26"
+      "from_date": "2026-05-01",
+      "to_date": "2026-12-29"
     },
     {
-      "movie": "Scene",
+      "movie": "Ramayana",
       "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-26"
-    },
-    {
-      "movie": "Meesaya Murukku 2",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-26"
-    },
-    {
-      "movie": "Thalaivar Thambi Thalaimaiyil",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-26"
-    },
-    {
-      "movie": "Vishwanath & Sons",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-26"
-    },
-    {
-      "movie": "Oru Naal Oru Kanavu",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-26"
-    },
-    {
-      "movie": "Mankatha",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-26"
-    },
-    {
-      "movie": "Gatta Kusthi 2",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-26"
+      "from_date": "2026-05-01",
+      "to_date": "2026-12-29"
     }
   ],
   "common_date_range": {
-    "from": "2026-01-01",
-    "to": "2026-12-26"
+    "from": "2026-05-01",
+    "to": "2026-12-29"
   },
   "venues": [
-    "MPS 3D Cinemas Tirupur"
+    "umaa rajendra Dindigul"
   ],
   "source": "BFilmy daily JSON feed only"
 }
