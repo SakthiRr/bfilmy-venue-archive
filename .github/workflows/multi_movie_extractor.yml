@@ -45,9 +45,9 @@ jobs:
           VENUES_INPUT: ${{ inputs.venues }}
         run: |
           mkdir -p output
-          printf '%s\\n' "$MOVIES_INPUT" > /tmp/movies.txt
+          printf '%s\n' "$MOVIES_INPUT" > /tmp/movies.txt
           if [ -n "$VENUES_INPUT" ]; then
-            printf '%s\\n' "$VENUES_INPUT" > /tmp/venues.txt
+            printf '%s\n' "$VENUES_INPUT" > /tmp/venues.txt
           else
             cat > /tmp/venues.txt <<'EOF'
           Sri Sakthi Cinemas Multiplex Tirupur
