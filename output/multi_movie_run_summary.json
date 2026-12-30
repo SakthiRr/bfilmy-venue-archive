@@ -4,22 +4,19 @@
   "movies_failed": [],
   "movies": [
     {
-      "movie": "Vishwanath and sons",
+      "movie": "jananayagan",
       "language": "Tamil",
-      "from_date": "2026-08-01",
+      "from_date": "2026-07-22",
       "to_date": "2026-12-29"
     }
   ],
   "common_date_range": {
-    "from": "2026-08-01",
+    "from": "2026-07-22",
     "to": "2026-12-29"
   },
   "venues": [
-    "TNT Theatre Harur",
-    "DMAX DNC Theatre Dharmapuri",
-    "ROX DNC Theatre Salem",
-    "Samundi by DNC Rasipuram",
-    "CSM DNC Komarapalayam"
+    "Karpagam sri karunambika tiruppur",
+    "Karpagam Theatres Coimbatore"
   ],
   "source": "BFilmy daily JSON feed only"
 }

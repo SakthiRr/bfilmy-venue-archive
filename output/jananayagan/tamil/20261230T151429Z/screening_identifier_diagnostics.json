@@ -1,0 +1,25 @@
+{
+  "matched_records": 269,
+  "session_id_present_records": 118,
+  "missing_session_id_records": 151,
+  "reused_session_id_groups": [],
+  "exact_duplicate_source_groups": [
+    {
+      "fingerprint": "89f5ca109721e64f4cfc10d919fa7935bab7cb36034a6d820609c4156f0c7fc2",
+      "records": 2,
+      "date": "2026-08-05",
+      "requested_venue": "Karpagam sri karunambika tiruppur",
+      "time": "02:30 PM",
+      "audi": "SCREEN1"
+    },
+    {
+      "fingerprint": "7a948e4f9697179cdc910863c13037bf96d1ea5d6dc265291f60880e4e1a36c3",
+      "records": 2,
+      "date": "2026-08-05",
+      "requested_venue": "Karpagam sri karunambika tiruppur",
+      "time": "10:45 AM",
+      "audi": "SCREEN1"
+    }
+  ],
+  "note": "Diagnostics only. No source records are removed, merged, or excluded from totals."
+}
