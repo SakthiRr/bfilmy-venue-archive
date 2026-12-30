@@ -1,77 +1,17 @@
 {
-  "movies_requested": 11,
-  "movies_succeeded": 11,
+  "movies_requested": 1,
+  "movies_succeeded": 1,
   "movies_failed": [],
   "movies": [
     {
-      "movie": "Jailer2",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-29"
-    },
-    {
-      "movie": "Jananayagan",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-29"
-    },
-    {
-      "movie": "Karuppu",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-29"
-    },
-    {
-      "movie": "Scene",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-29"
-    },
-    {
-      "movie": "Avengers: Doomsday",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-29"
-    },
-    {
       "movie": "Avengers: Doomsday",
       "language": "English",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-29"
-    },
-    {
-      "movie": "Mandaadi",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-29"
-    },
-    {
-      "movie": "Vishwanathandsons",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-29"
-    },
-    {
-      "movie": "O.M: Operation Mole",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-29"
-    },
-    {
-      "movie": "Meesayamurukku2",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-29"
-    },
-    {
-      "movie": "Ramayana",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
+      "from_date": "2026-12-15",
       "to_date": "2026-12-29"
     }
   ],
   "common_date_range": {
-    "from": "2026-01-01",
+    "from": "2026-12-15",
     "to": "2026-12-29"
   },
   "venues": [
