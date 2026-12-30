@@ -1,0 +1,25 @@
+{
+  "matched_records": 77,
+  "session_id_present_records": 47,
+  "missing_session_id_records": 30,
+  "reused_session_id_groups": [],
+  "exact_duplicate_source_groups": [
+    {
+      "fingerprint": "76bbe8085ec6ae335591358de574fbf2aae2c3ab7f39228599caadf4d19ba8a6",
+      "records": 2,
+      "date": "2026-08-21",
+      "requested_venue": "Karpagam Sri Karunambika Cinemas A/C 4K Dolby Atmos, Avinashi, Tiruppur",
+      "time": "11:00 AM",
+      "audi": "SCREEN1"
+    },
+    {
+      "fingerprint": "fb52fe3ba07092c7735e310c8f5f08402ed1886eef7a78d97b9acd5debb6deb9",
+      "records": 2,
+      "date": "2026-08-31",
+      "requested_venue": "Karpagam Sri Karunambika Cinemas A/C 4K Dolby Atmos, Avinashi, Tiruppur",
+      "time": "06:30 PM",
+      "audi": "SCREEN2"
+    }
+  ],
+  "note": "Diagnostics only. No source records are removed, merged, or excluded from totals."
+}
