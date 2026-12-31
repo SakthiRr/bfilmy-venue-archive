@@ -1,23 +1,51 @@
 {
-  "movies_requested": 1,
-  "movies_succeeded": 1,
+  "movies_requested": 6,
+  "movies_succeeded": 6,
   "movies_failed": [],
   "movies": [
     {
-      "movie": "Avengers: Doomsday",
-      "language": "English",
-      "from_date": "2026-12-15",
-      "to_date": "2026-12-29"
+      "movie": "Karuppu",
+      "language": "Tamil",
+      "from_date": "2026-02-01",
+      "to_date": "2026-12-30"
+    },
+    {
+      "movie": "Jailer 2",
+      "language": "Tamil",
+      "from_date": "2026-02-01",
+      "to_date": "2026-12-30"
+    },
+    {
+      "movie": "Jana Nayagan",
+      "language": "Tamil",
+      "from_date": "2026-02-01",
+      "to_date": "2026-12-30"
+    },
+    {
+      "movie": "Ramayana",
+      "language": "Hindi",
+      "from_date": "2026-02-01",
+      "to_date": "2026-12-30"
+    },
+    {
+      "movie": "Ramayana",
+      "language": "Tamil",
+      "from_date": "2026-02-01",
+      "to_date": "2026-12-30"
+    },
+    {
+      "movie": "Thaaikizhavi",
+      "language": "Tamil",
+      "from_date": "2026-02-01",
+      "to_date": "2026-12-30"
     }
   ],
   "common_date_range": {
-    "from": "2026-12-15",
-    "to": "2026-12-29"
+    "from": "2026-02-01",
+    "to": "2026-12-30"
   },
   "venues": [
-    "Ritzy Sha Cinemas, Madurai",
-    "Ritzy Banu Cinemas, Thirumangalam",
-    "Ritzy Sri Ram, Virudhunagar"
+    "Vijay Theatres Pudukkottai"
   ],
   "source": "BFilmy daily JSON feed only"
 }

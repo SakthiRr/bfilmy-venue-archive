@@ -1,0 +1,33 @@
+{
+  "matched_records": 95,
+  "session_id_present_records": 95,
+  "missing_session_id_records": 0,
+  "reused_session_id_groups": [],
+  "exact_duplicate_source_groups": [
+    {
+      "fingerprint": "945742f55b73064ae85b449425d30d0e935ac41b97b272e72111a3f89164e505",
+      "records": 2,
+      "date": "2026-11-24",
+      "requested_venue": "Vijay Theatres Pudukkottai",
+      "time": "06:15 PM",
+      "audi": "VIJAY THEATRE"
+    },
+    {
+      "fingerprint": "e80c706ec63819eafd3506f58468bce01cec57fecc5ca986520c48825d9930b1",
+      "records": 2,
+      "date": "2026-11-24",
+      "requested_venue": "Vijay Theatres Pudukkottai",
+      "time": "10:30 AM",
+      "audi": "VIJAY THEATRE"
+    },
+    {
+      "fingerprint": "0e12fc189c4f0098c6697d87b18b2b0f6090ba147f06dba615132dd0dbca66cb",
+      "records": 2,
+      "date": "2026-11-25",
+      "requested_venue": "Vijay Theatres Pudukkottai",
+      "time": "02:15 PM",
+      "audi": "VIJAY THEATRE"
+    }
+  ],
+  "note": "Diagnostics only. No source records are removed, merged, or excluded from totals."
+}
