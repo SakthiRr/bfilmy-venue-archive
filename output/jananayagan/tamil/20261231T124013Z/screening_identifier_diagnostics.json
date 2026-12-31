@@ -1,0 +1,17 @@
+{
+  "matched_records": 141,
+  "session_id_present_records": 15,
+  "missing_session_id_records": 126,
+  "reused_session_id_groups": [],
+  "exact_duplicate_source_groups": [
+    {
+      "fingerprint": "20b4792288aeda44a5c02d1979a15bd121bc30221fd408267d164f644ac5cd95",
+      "records": 2,
+      "date": "2026-07-25",
+      "requested_venue": "Sri Ganga Cinemas Chennai",
+      "time": "07:20 PM",
+      "audi": "SRI YAMUNA THEATRE A/C DOLBY ATMOS 3D"
+    }
+  ],
+  "note": "Diagnostics only. No source records are removed, merged, or excluded from totals."
+}

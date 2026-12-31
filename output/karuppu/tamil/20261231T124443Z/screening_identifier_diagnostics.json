@@ -1,0 +1,33 @@
+{
+  "matched_records": 161,
+  "session_id_present_records": 0,
+  "missing_session_id_records": 161,
+  "reused_session_id_groups": [],
+  "exact_duplicate_source_groups": [
+    {
+      "fingerprint": "e4d2aca3e102b4fdd05237f6eb7447b26e81613bacdc5119487ebe721727234f",
+      "records": 2,
+      "date": "2026-01-30",
+      "requested_venue": "Sri Ganga Cinemas Chennai",
+      "time": "03:40 PM",
+      "audi": "Kaveri V2.0"
+    },
+    {
+      "fingerprint": "dc69a283a00096c732a062688963b20e3e216fab102b95c90bf33ed0daa074d8",
+      "records": 3,
+      "date": "2026-01-30",
+      "requested_venue": "Sri Ganga Cinemas Chennai",
+      "time": "12:15 PM",
+      "audi": "Kaveri V2.0"
+    },
+    {
+      "fingerprint": "77f643a1ee790c0f48689b1915e803116be0c6f0731902ed0c8f857353d5a8b9",
+      "records": 2,
+      "date": "2026-06-16",
+      "requested_venue": "Sri Ganga Cinemas Chennai",
+      "time": "03:40 PM",
+      "audi": "SRI YAMUNA THEATRE A/C DOLBY ATMOS 3D"
+    }
+  ],
+  "note": "Diagnostics only. No source records are removed, merged, or excluded from totals."
+}
