@@ -1,0 +1,81 @@
+{
+  "matched_records": 53,
+  "session_id_present_records": 0,
+  "missing_session_id_records": 53,
+  "reused_session_id_groups": [],
+  "exact_duplicate_source_groups": [
+    {
+      "fingerprint": "b8498531f32098b42fff3dac35159acb736f288c5b6526ecf367d0a72534744e",
+      "records": 7,
+      "date": "2026-01-16",
+      "requested_venue": "sri ganga cinemas chennai",
+      "time": "10:50 PM",
+      "audi": "Kaveri V2.0"
+    },
+    {
+      "fingerprint": "d731eac8f1d056c7eab05be4f624c6e9fb3688a49822395d1f6e427672e2f66f",
+      "records": 3,
+      "date": "2026-01-19",
+      "requested_venue": "sri ganga cinemas chennai",
+      "time": "07:10 PM",
+      "audi": "Sri Ganga Theatre A/C Dolby atmos"
+    },
+    {
+      "fingerprint": "37f24fbdb6a0909ed98e480c448fb4fbef71085fc996fc6149d03581be6d13fb",
+      "records": 3,
+      "date": "2026-01-19",
+      "requested_venue": "sri ganga cinemas chennai",
+      "time": "12:20 PM",
+      "audi": "Sri Ganga Theatre A/C Dolby atmos"
+    },
+    {
+      "fingerprint": "223d80282c090b8c87a941a1694720fb35fe0280747603bb4019147a16f7a13f",
+      "records": 2,
+      "date": "2026-01-20",
+      "requested_venue": "sri ganga cinemas chennai",
+      "time": "03:40 PM",
+      "audi": "Sri Ganga Theatre A/C Dolby atmos"
+    },
+    {
+      "fingerprint": "719bb8c7804021be3365fbac6fd844d093ef4be93337705a75d396c02a984886",
+      "records": 2,
+      "date": "2026-01-20",
+      "requested_venue": "sri ganga cinemas chennai",
+      "time": "07:10 PM",
+      "audi": "Sri Ganga Theatre A/C Dolby atmos"
+    },
+    {
+      "fingerprint": "0875ae082135c9398baab9f5383961dbe1171afafae55dbc0ecdf2bf712028c4",
+      "records": 4,
+      "date": "2026-01-20",
+      "requested_venue": "sri ganga cinemas chennai",
+      "time": "10:50 PM",
+      "audi": "Sri Ganga Theatre A/C Dolby atmos"
+    },
+    {
+      "fingerprint": "378e6587cd3770f2bca3472a75c1a73e66dbc2f78fd6292f78a403620de30368",
+      "records": 3,
+      "date": "2026-01-27",
+      "requested_venue": "sri ganga cinemas chennai",
+      "time": "03:45 PM",
+      "audi": "Kaveri V2.0"
+    },
+    {
+      "fingerprint": "57e88780df7b0a09096564f859e1887eee55e3fe06d86ffad2c3411a072cf1c5",
+      "records": 2,
+      "date": "2026-01-27",
+      "requested_venue": "sri ganga cinemas chennai",
+      "time": "07:10 PM",
+      "audi": "Sri Yamuna Theatre A/C Dolby atmos 3D"
+    },
+    {
+      "fingerprint": "96d2acf91a2a80e2c3cf5284848502e2cc31e3385e2b517791e2c4f2fefad630",
+      "records": 3,
+      "date": "2026-01-27",
+      "requested_venue": "sri ganga cinemas chennai",
+      "time": "12:15 PM",
+      "audi": "Kaveri V2.0"
+    }
+  ],
+  "note": "Diagnostics only. No source records are removed, merged, or excluded from totals."
+}
