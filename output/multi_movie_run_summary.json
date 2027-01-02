@@ -1,75 +1,51 @@
 {
-  "movies_requested": 10,
-  "movies_succeeded": 10,
+  "movies_requested": 6,
+  "movies_succeeded": 6,
   "movies_failed": [],
   "movies": [
     {
       "movie": "Jailer 2",
       "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-30"
+      "from_date": "2026-05-01",
+      "to_date": "2027-01-01"
     },
     {
       "movie": "Jana Nayagan",
       "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-30"
-    },
-    {
-      "movie": "Karuppu",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-30"
+      "from_date": "2026-05-01",
+      "to_date": "2027-01-01"
     },
     {
       "movie": "Irandu Vaanam",
       "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-30"
+      "from_date": "2026-05-01",
+      "to_date": "2027-01-01"
     },
     {
-      "movie": "Thalaivar Thambi Thalaimayil",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-30"
+      "movie": "Avengers: Doomsday",
+      "language": "English",
+      "from_date": "2026-05-01",
+      "to_date": "2027-01-01"
     },
     {
-      "movie": "Vishwanath And Sons",
+      "movie": "Avengers: Doomsday",
       "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-30"
+      "from_date": "2026-05-01",
+      "to_date": "2027-01-01"
     },
     {
-      "movie": "Mandaadi",
+      "movie": "Karuppu",
       "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-30"
-    },
-    {
-      "movie": "DC",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-30"
-    },
-    {
-      "movie": "Gatta Kusthi 2",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-30"
-    },
-    {
-      "movie": "Youth",
-      "language": "Tamil",
-      "from_date": "2026-01-01",
-      "to_date": "2026-12-30"
+      "from_date": "2026-05-01",
+      "to_date": "2027-01-01"
     }
   ],
   "common_date_range": {
-    "from": "2026-01-01",
-    "to": "2026-12-30"
+    "from": "2026-05-01",
+    "to": "2027-01-01"
   },
   "venues": [
-    "Sri Ganga Cinemas Chennai"
+    "Devi Cineplex Chennai"
   ],
   "source": "BFilmy daily JSON feed only"
 }
